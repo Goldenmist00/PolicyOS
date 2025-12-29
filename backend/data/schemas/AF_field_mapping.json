@@ -1,0 +1,622 @@
+{
+  "region": "AF",
+  "generated_at": "2025-09-14T11:13:05.709828",
+  "field_mappings": {
+    "first-name": {
+      "standard_name": "first-name",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Name",
+      "usage_frequency": 21,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "surname": {
+      "standard_name": "surname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Last name",
+      "usage_frequency": 21,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "email-address": {
+      "standard_name": "email-address",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "E-mail address",
+      "usage_frequency": 21,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "phone-number": {
+      "standard_name": "phone-number",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Phone number",
+      "usage_frequency": 21,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "id-number": {
+      "standard_name": "id-number",
+      "category": "General",
+      "data_type": "string",
+      "description": "ID number",
+      "usage_frequency": 21,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "call-me-back-menu-popup-t-and-c": {
+      "standard_name": "call-me-back-menu-popup-t-and-c",
+      "category": "General",
+      "data_type": "boolean",
+      "description": "I agree to the Terms & conditions, which includes a credit check that will be performed on submission.",
+      "usage_frequency": 21,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "call-me-back-menu-popup-submit": {
+      "standard_name": "call-me-back-menu-popup-submit",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 15,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "call-me-back-menu-popup-submit1": {
+      "standard_name": "call-me-back-menu-popup-submit1",
+      "category": "General",
+      "data_type": "string",
+      "description": "Call me back",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "search": {
+      "standard_name": "search",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search",
+      "usage_frequency": 27,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "firstname": {
+      "standard_name": "firstname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First name",
+      "usage_frequency": 15,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "lastname": {
+      "standard_name": "lastname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Surname",
+      "usage_frequency": 15,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "contactnumber": {
+      "standard_name": "contactnumber",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Contact Number",
+      "usage_frequency": 18,
+      "insurers_count": 2,
+      "popularity_score": 0.2857142857142857
+    },
+    "email": {
+      "standard_name": "email",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Email",
+      "usage_frequency": 12,
+      "insurers_count": 3,
+      "popularity_score": 0.42857142857142855
+    },
+    "message": {
+      "standard_name": "message",
+      "category": "Pet Information",
+      "data_type": "string",
+      "description": "message",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "s": {
+      "standard_name": "s",
+      "category": "General",
+      "data_type": "string",
+      "description": "Type and hit enter...",
+      "usage_frequency": 18,
+      "insurers_count": 2,
+      "popularity_score": 0.2857142857142857
+    },
+    "name": {
+      "standard_name": "name",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Name...",
+      "usage_frequency": 9,
+      "insurers_count": 2,
+      "popularity_score": 0.2857142857142857
+    },
+    "_mc4wp_honeypot": {
+      "standard_name": "_mc4wp_honeypot",
+      "category": "General",
+      "data_type": "string",
+      "description": "_mc4wp_honeypot",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "_mc4wp_form_id": {
+      "standard_name": "_mc4wp_form_id",
+      "category": "General",
+      "data_type": "string",
+      "description": "Leave this field empty if you're human",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "_mc4wp_form_element_id": {
+      "standard_name": "_mc4wp_form_element_id",
+      "category": "General",
+      "data_type": "string",
+      "description": "Leave this field empty if you're human",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "ifirstname": {
+      "standard_name": "ifirstname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Full Name",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "iemailaddress": {
+      "standard_name": "iemailaddress",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Email Address",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "imobilenumber": {
+      "standard_name": "imobilenumber",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Contact Number",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_1": {
+      "standard_name": "input_1",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First Name ",
+      "usage_frequency": 12,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_3": {
+      "standard_name": "input_3",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Surname ",
+      "usage_frequency": 15,
+      "insurers_count": 2,
+      "popularity_score": 0.2857142857142857
+    },
+    "input_4": {
+      "standard_name": "input_4",
+      "category": "Contact Information",
+      "data_type": "email",
+      "description": "Email ",
+      "usage_frequency": 12,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_submit_button_1": {
+      "standard_name": "gform_submit_button_1",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_unique_id": {
+      "standard_name": "gform_unique_id",
+      "category": "General",
+      "data_type": "string",
+      "description": "gform_unique_id",
+      "usage_frequency": 15,
+      "insurers_count": 2,
+      "popularity_score": 0.2857142857142857
+    },
+    "input_2": {
+      "standard_name": "input_2",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Surname",
+      "usage_frequency": 12,
+      "insurers_count": 2,
+      "popularity_score": 0.2857142857142857
+    },
+    "input_5": {
+      "standard_name": "input_5",
+      "category": "General",
+      "data_type": "text",
+      "description": "Your Message",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_submit_button_3": {
+      "standard_name": "gform_submit_button_3",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "partial_entry_id": {
+      "standard_name": "partial_entry_id",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Your name",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_10": {
+      "standard_name": "input_10",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Your name",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_12": {
+      "standard_name": "input_12",
+      "category": "Contact Information",
+      "data_type": "email",
+      "description": "Email address",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_13": {
+      "standard_name": "input_13",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Phone number",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_14": {
+      "standard_name": "input_14",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Morning",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_next_button_5_9": {
+      "standard_name": "gform_next_button_5_9",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_7": {
+      "standard_name": "input_7",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Comprehensive Plan",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_25": {
+      "standard_name": "input_25",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Age",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_23": {
+      "standard_name": "input_23",
+      "category": "Pet Information",
+      "data_type": "enum",
+      "description": "Dog breed",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_24": {
+      "standard_name": "input_24",
+      "category": "Pet Information",
+      "data_type": "enum",
+      "description": "Cat breed",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_6": {
+      "standard_name": "input_6",
+      "category": "Pet Information",
+      "data_type": "string",
+      "description": "How long have you had this pet?",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_27": {
+      "standard_name": "input_27",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Platinum: 15% of claim, min. R250, All Gastro-Intestinal related conditions excess – 15% or min. R500 per claim",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_36": {
+      "standard_name": "input_36",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Yes",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_37": {
+      "standard_name": "input_37",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Yes",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_previous_button_5_20": {
+      "standard_name": "gform_previous_button_5_20",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_next_button_5_20": {
+      "standard_name": "gform_next_button_5_20",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "input_40": {
+      "standard_name": "input_40",
+      "category": "General",
+      "data_type": "string",
+      "description": "X/Twitter",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_previous_button_5": {
+      "standard_name": "gform_previous_button_5",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "reasonoptions": {
+      "standard_name": "reasonoptions",
+      "category": "General",
+      "data_type": "enum",
+      "description": "ReasonOptions",
+      "usage_frequency": 15,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "fullnameinput": {
+      "standard_name": "fullnameinput",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Name and Surname",
+      "usage_frequency": 15,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "contactnumberinput": {
+      "standard_name": "contactnumberinput",
+      "category": "Contact Information",
+      "data_type": "phone",
+      "description": "Contact Number",
+      "usage_frequency": 15,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "idnumber": {
+      "standard_name": "idnumber",
+      "category": "General",
+      "data_type": "string",
+      "description": "ID number",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "dropdown-basic": {
+      "standard_name": "dropdown-basic",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    },
+    "freetextfield": {
+      "standard_name": "freetextfield",
+      "category": "General",
+      "data_type": "text",
+      "description": "freeTextField",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.14285714285714285
+    }
+  },
+  "category_mappings": {
+    "Personal Information": [
+      "first-name",
+      "surname",
+      "firstname",
+      "lastname",
+      "name",
+      "ifirstname",
+      "input_1",
+      "input_3",
+      "input_2",
+      "partial_entry_id",
+      "input_10",
+      "fullnameinput"
+    ],
+    "Contact Information": [
+      "email-address",
+      "phone-number",
+      "contactnumber",
+      "email",
+      "iemailaddress",
+      "imobilenumber",
+      "input_4",
+      "input_12",
+      "input_13",
+      "contactnumberinput"
+    ],
+    "General": [
+      "id-number",
+      "call-me-back-menu-popup-t-and-c",
+      "call-me-back-menu-popup-submit",
+      "call-me-back-menu-popup-submit1",
+      "search",
+      "s",
+      "_mc4wp_honeypot",
+      "_mc4wp_form_id",
+      "_mc4wp_form_element_id",
+      "gform_submit_button_1",
+      "gform_unique_id",
+      "input_5",
+      "gform_submit_button_3",
+      "input_14",
+      "gform_next_button_5_9",
+      "input_7",
+      "input_25",
+      "input_27",
+      "input_36",
+      "input_37",
+      "gform_previous_button_5_20",
+      "gform_next_button_5_20",
+      "input_40",
+      "gform_previous_button_5",
+      "reasonoptions",
+      "idnumber",
+      "dropdown-basic",
+      "freetextfield"
+    ],
+    "Pet Information": [
+      "message",
+      "input_23",
+      "input_24",
+      "input_6"
+    ]
+  },
+  "cross_insurer_fields": [
+    {
+      "field_name": "contactnumber",
+      "insurers": [
+        "MiWay",
+        "Hollard"
+      ],
+      "usage_count": 18,
+      "category": "Contact Information"
+    },
+    {
+      "field_name": "s",
+      "insurers": [
+        "Petinsurance",
+        "MediPet"
+      ],
+      "usage_count": 18,
+      "category": "General"
+    },
+    {
+      "field_name": "input_3",
+      "insurers": [
+        "PawPaw Pets",
+        "MediPet"
+      ],
+      "usage_count": 15,
+      "category": "Personal Information"
+    },
+    {
+      "field_name": "gform_unique_id",
+      "insurers": [
+        "PawPaw Pets",
+        "MediPet"
+      ],
+      "usage_count": 15,
+      "category": "General"
+    },
+    {
+      "field_name": "email",
+      "insurers": [
+        "MiWay",
+        "Petinsurance",
+        "Hollard"
+      ],
+      "usage_count": 12,
+      "category": "Contact Information"
+    },
+    {
+      "field_name": "input_2",
+      "insurers": [
+        "PawPaw Pets",
+        "MediPet"
+      ],
+      "usage_count": 12,
+      "category": "Personal Information"
+    },
+    {
+      "field_name": "name",
+      "insurers": [
+        "Petinsurance",
+        "Hollard"
+      ],
+      "usage_count": 9,
+      "category": "Personal Information"
+    }
+  ]
+}

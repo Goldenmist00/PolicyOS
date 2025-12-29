@@ -1,0 +1,3309 @@
+{
+  "schema_metadata": {
+    "region": "AF",
+    "generated_at": "2025-09-14T11:13:05.704852",
+    "total_records": 486,
+    "schema_version": "2.0",
+    "data_source": "AF_complete_data.csv"
+  },
+  "insurers": {
+    "Santam": {
+      "insurer_info": {
+        "name": "Santam",
+        "region": "AF",
+        "forms_count": 7,
+        "fields_count": 147,
+        "form_types": [
+          "General Form",
+          "Claim Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "AF_Santam_form_1": {
+          "form_metadata": {
+            "form_name": "AF_Santam_form_1",
+            "form_type": "General Form",
+            "source_file": "AF_Santam_form_1.json",
+            "last_updated": "2025-09-14T00:23:58.199381",
+            "fields_count": 21
+          },
+          "fields": {
+            "first-name": {
+              "field_name": "first-name",
+              "description": "Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first-name"
+            },
+            "surname": {
+              "field_name": "surname",
+              "description": "Last name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "surname"
+            },
+            "email-address": {
+              "field_name": "email-address",
+              "description": "E-mail address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email-address"
+            },
+            "phone-number": {
+              "field_name": "phone-number",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone-number"
+            },
+            "id-number": {
+              "field_name": "id-number",
+              "description": "ID number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "id-number"
+            },
+            "call-me-back-menu-popup-t-and-c": {
+              "field_name": "call-me-back-menu-popup-t-and-c",
+              "description": "I agree to the Terms & conditions, which includes a credit check that will be performed on submission.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-T-and-C"
+            },
+            "call-me-back-menu-popup-submit": {
+              "field_name": "call-me-back-menu-popup-submit",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-Submit"
+            }
+          }
+        },
+        "AF_Santam_form_2": {
+          "form_metadata": {
+            "form_name": "AF_Santam_form_2",
+            "form_type": "General Form",
+            "source_file": "AF_Santam_form_2.json",
+            "last_updated": "2025-09-14T00:23:58.201591",
+            "fields_count": 21
+          },
+          "fields": {
+            "first-name": {
+              "field_name": "first-name",
+              "description": "first-name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first-name"
+            },
+            "surname": {
+              "field_name": "surname",
+              "description": "surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "surname"
+            },
+            "phone-number": {
+              "field_name": "phone-number",
+              "description": "phone-number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone-number"
+            },
+            "id-number": {
+              "field_name": "id-number",
+              "description": "id-number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "id-number"
+            },
+            "email-address": {
+              "field_name": "email-address",
+              "description": "email-address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email-address"
+            },
+            "call-me-back-menu-popup-t-and-c": {
+              "field_name": "call-me-back-menu-popup-t-and-c",
+              "description": "I agree to the Terms & conditions, which might include a credit check upon submission.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-T-and-C"
+            },
+            "call-me-back-menu-popup-submit1": {
+              "field_name": "call-me-back-menu-popup-submit1",
+              "description": "Call me back",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-Submit1"
+            }
+          }
+        },
+        "AF_Santam_form_3": {
+          "form_metadata": {
+            "form_name": "AF_Santam_form_3",
+            "form_type": "General Form",
+            "source_file": "AF_Santam_form_3.json",
+            "last_updated": "2025-09-14T00:24:03.944243",
+            "fields_count": 21
+          },
+          "fields": {
+            "first-name": {
+              "field_name": "first-name",
+              "description": "Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first-name"
+            },
+            "surname": {
+              "field_name": "surname",
+              "description": "Last name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "surname"
+            },
+            "email-address": {
+              "field_name": "email-address",
+              "description": "E-mail address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email-address"
+            },
+            "phone-number": {
+              "field_name": "phone-number",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone-number"
+            },
+            "id-number": {
+              "field_name": "id-number",
+              "description": "ID number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "id-number"
+            },
+            "call-me-back-menu-popup-t-and-c": {
+              "field_name": "call-me-back-menu-popup-t-and-c",
+              "description": "I agree to the Terms & conditions, which includes a credit check that will be performed on submission.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-T-and-C"
+            },
+            "call-me-back-menu-popup-submit": {
+              "field_name": "call-me-back-menu-popup-submit",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-Submit"
+            }
+          }
+        },
+        "AF_Santam_form_4": {
+          "form_metadata": {
+            "form_name": "AF_Santam_form_4",
+            "form_type": "General Form",
+            "source_file": "AF_Santam_form_4.json",
+            "last_updated": "2025-09-14T00:24:03.946386",
+            "fields_count": 21
+          },
+          "fields": {
+            "first-name": {
+              "field_name": "first-name",
+              "description": "first-name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first-name"
+            },
+            "surname": {
+              "field_name": "surname",
+              "description": "surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "surname"
+            },
+            "phone-number": {
+              "field_name": "phone-number",
+              "description": "phone-number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone-number"
+            },
+            "id-number": {
+              "field_name": "id-number",
+              "description": "id-number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "id-number"
+            },
+            "email-address": {
+              "field_name": "email-address",
+              "description": "email-address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email-address"
+            },
+            "call-me-back-menu-popup-t-and-c": {
+              "field_name": "call-me-back-menu-popup-t-and-c",
+              "description": "I agree to the Terms & conditions, which might include a credit check upon submission.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-T-and-C"
+            },
+            "call-me-back-menu-popup-submit1": {
+              "field_name": "call-me-back-menu-popup-submit1",
+              "description": "Call me back",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-Submit1"
+            }
+          }
+        },
+        "AF_Santam_form_5": {
+          "form_metadata": {
+            "form_name": "AF_Santam_form_5",
+            "form_type": "General Form",
+            "source_file": "AF_Santam_form_5.json",
+            "last_updated": "2025-09-14T00:24:10.748101",
+            "fields_count": 21
+          },
+          "fields": {
+            "first-name": {
+              "field_name": "first-name",
+              "description": "Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first-name"
+            },
+            "surname": {
+              "field_name": "surname",
+              "description": "Last name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "surname"
+            },
+            "email-address": {
+              "field_name": "email-address",
+              "description": "E-mail address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email-address"
+            },
+            "phone-number": {
+              "field_name": "phone-number",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone-number"
+            },
+            "id-number": {
+              "field_name": "id-number",
+              "description": "ID number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "id-number"
+            },
+            "call-me-back-menu-popup-t-and-c": {
+              "field_name": "call-me-back-menu-popup-t-and-c",
+              "description": "I agree to the Terms & conditions, which includes a credit check that will be performed on submission.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-T-and-C"
+            },
+            "call-me-back-menu-popup-submit": {
+              "field_name": "call-me-back-menu-popup-submit",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-Submit"
+            }
+          }
+        },
+        "AF_Santam_form_6": {
+          "form_metadata": {
+            "form_name": "AF_Santam_form_6",
+            "form_type": "General Form",
+            "source_file": "AF_Santam_form_6.json",
+            "last_updated": "2025-09-14T00:24:16.448451",
+            "fields_count": 21
+          },
+          "fields": {
+            "first-name": {
+              "field_name": "first-name",
+              "description": "Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first-name"
+            },
+            "surname": {
+              "field_name": "surname",
+              "description": "Last name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "surname"
+            },
+            "email-address": {
+              "field_name": "email-address",
+              "description": "E-mail address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email-address"
+            },
+            "phone-number": {
+              "field_name": "phone-number",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone-number"
+            },
+            "id-number": {
+              "field_name": "id-number",
+              "description": "ID number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "id-number"
+            },
+            "call-me-back-menu-popup-t-and-c": {
+              "field_name": "call-me-back-menu-popup-t-and-c",
+              "description": "I agree to the Terms & conditions, which includes a credit check that will be performed on submission.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-T-and-C"
+            },
+            "call-me-back-menu-popup-submit": {
+              "field_name": "call-me-back-menu-popup-submit",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-Submit"
+            }
+          }
+        },
+        "AF_Santam_form_7": {
+          "form_metadata": {
+            "form_name": "AF_Santam_form_7",
+            "form_type": "Claim Form",
+            "source_file": "AF_Santam_form_7.json",
+            "last_updated": "2025-09-14T00:24:23.394629",
+            "fields_count": 21
+          },
+          "fields": {
+            "first-name": {
+              "field_name": "first-name",
+              "description": "Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first-name"
+            },
+            "surname": {
+              "field_name": "surname",
+              "description": "Last name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "surname"
+            },
+            "email-address": {
+              "field_name": "email-address",
+              "description": "E-mail address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email-address"
+            },
+            "phone-number": {
+              "field_name": "phone-number",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone-number"
+            },
+            "id-number": {
+              "field_name": "id-number",
+              "description": "ID number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "id-number"
+            },
+            "call-me-back-menu-popup-t-and-c": {
+              "field_name": "call-me-back-menu-popup-t-and-c",
+              "description": "I agree to the Terms & conditions, which includes a credit check that will be performed on submission.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-T-and-C"
+            },
+            "call-me-back-menu-popup-submit": {
+              "field_name": "call-me-back-menu-popup-submit",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call-Me-Back-Menu-Popup-Submit"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "Personal Information": 14,
+          "Contact Information": 14,
+          "General": 21
+        },
+        "data_type_distribution": {
+          "string": 42,
+          "boolean": 7
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "MiWay": {
+      "insurer_info": {
+        "name": "MiWay",
+        "region": "AF",
+        "forms_count": 14,
+        "fields_count": 78,
+        "form_types": [
+          "General Form",
+          "Quote Form",
+          "Claim Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "Pet Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "AF_MiWay_form_8": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_8",
+            "form_type": "General Form",
+            "source_file": "AF_MiWay_form_8.json",
+            "last_updated": "2025-09-14T00:25:09.992102",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "AF_MiWay_form_9": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_9",
+            "form_type": "Claim Form",
+            "source_file": "AF_MiWay_form_9.json",
+            "last_updated": "2025-09-14T00:25:16.894447",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "AF_MiWay_form_10": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_10",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_10.json",
+            "last_updated": "2025-09-14T00:25:22.538142",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "AF_MiWay_form_11": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_11",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_11.json",
+            "last_updated": "2025-09-14T00:25:22.539807",
+            "fields_count": 9
+          },
+          "fields": {
+            "firstname": {
+              "field_name": "firstname",
+              "description": "First name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "firstName"
+            },
+            "lastname": {
+              "field_name": "lastname",
+              "description": "Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "lastName"
+            },
+            "contactnumber": {
+              "field_name": "contactnumber",
+              "description": "Contact Number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contactNumber"
+            }
+          }
+        },
+        "AF_MiWay_form_12": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_12",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_12.json",
+            "last_updated": "2025-09-14T00:25:25.695036",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "AF_MiWay_form_13": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_13",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_13.json",
+            "last_updated": "2025-09-14T00:25:25.697816",
+            "fields_count": 9
+          },
+          "fields": {
+            "firstname": {
+              "field_name": "firstname",
+              "description": "First name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "firstName"
+            },
+            "lastname": {
+              "field_name": "lastname",
+              "description": "Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "lastName"
+            },
+            "contactnumber": {
+              "field_name": "contactnumber",
+              "description": "Contact Number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contactNumber"
+            }
+          }
+        },
+        "AF_MiWay_form_14": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_14",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_14.json",
+            "last_updated": "2025-09-14T00:25:28.801767",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "AF_MiWay_form_15": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_15",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_15.json",
+            "last_updated": "2025-09-14T00:25:28.803597",
+            "fields_count": 9
+          },
+          "fields": {
+            "firstname": {
+              "field_name": "firstname",
+              "description": "First name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "firstName"
+            },
+            "lastname": {
+              "field_name": "lastname",
+              "description": "Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "lastName"
+            },
+            "contactnumber": {
+              "field_name": "contactnumber",
+              "description": "Contact Number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contactNumber"
+            }
+          }
+        },
+        "AF_MiWay_form_16": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_16",
+            "form_type": "General Form",
+            "source_file": "AF_MiWay_form_16.json",
+            "last_updated": "2025-09-14T00:25:36.281415",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "AF_MiWay_form_17": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_17",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_17.json",
+            "last_updated": "2025-09-14T00:25:36.287395",
+            "fields_count": 15
+          },
+          "fields": {
+            "firstname": {
+              "field_name": "firstname",
+              "description": "First name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "firstName"
+            },
+            "lastname": {
+              "field_name": "lastname",
+              "description": "Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "lastName"
+            },
+            "contactnumber": {
+              "field_name": "contactnumber",
+              "description": "Contact Number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contactNumber"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "message": {
+              "field_name": "message",
+              "description": "message",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "message"
+            }
+          }
+        },
+        "AF_MiWay_form_18": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_18",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_18.json",
+            "last_updated": "2025-09-14T00:25:43.015154",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "AF_MiWay_form_19": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_19",
+            "form_type": "Quote Form",
+            "source_file": "AF_MiWay_form_19.json",
+            "last_updated": "2025-09-14T00:25:43.017204",
+            "fields_count": 9
+          },
+          "fields": {
+            "firstname": {
+              "field_name": "firstname",
+              "description": "First name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "firstName"
+            },
+            "lastname": {
+              "field_name": "lastname",
+              "description": "Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "lastName"
+            },
+            "contactnumber": {
+              "field_name": "contactnumber",
+              "description": "Contact Number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contactNumber"
+            }
+          }
+        },
+        "AF_MiWay_form_20": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_20",
+            "form_type": "Claim Form",
+            "source_file": "AF_MiWay_form_20.json",
+            "last_updated": "2025-09-14T00:25:51.188092",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "AF_MiWay_form_21": {
+          "form_metadata": {
+            "form_name": "AF_MiWay_form_21",
+            "form_type": "Claim Form",
+            "source_file": "AF_MiWay_form_21.json",
+            "last_updated": "2025-09-14T00:26:00.906124",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 9,
+          "Personal Information": 10,
+          "Contact Information": 6,
+          "Pet Information": 1
+        },
+        "data_type_distribution": {
+          "string": 26
+        },
+        "most_common_category": "Personal Information",
+        "most_common_data_type": "string"
+      }
+    },
+    "Petinsurance": {
+      "insurer_info": {
+        "name": "Petinsurance",
+        "region": "AF",
+        "forms_count": 5,
+        "fields_count": 45,
+        "form_types": [
+          "General Form",
+          "Quote Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "AF_Petinsurance_form_22": {
+          "form_metadata": {
+            "form_name": "AF_Petinsurance_form_22",
+            "form_type": "General Form",
+            "source_file": "AF_Petinsurance_form_22.json",
+            "last_updated": "2025-09-14T00:27:00.780951",
+            "fields_count": 3
+          },
+          "fields": {
+            "s": {
+              "field_name": "s",
+              "description": "Type and hit enter...",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "s"
+            }
+          }
+        },
+        "AF_Petinsurance_form_23": {
+          "form_metadata": {
+            "form_name": "AF_Petinsurance_form_23",
+            "form_type": "General Form",
+            "source_file": "AF_Petinsurance_form_23.json",
+            "last_updated": "2025-09-14T00:27:00.782734",
+            "fields_count": 15
+          },
+          "fields": {
+            "name": {
+              "field_name": "name",
+              "description": "Name...",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "NAME"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email...",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "EMAIL"
+            },
+            "_mc4wp_honeypot": {
+              "field_name": "_mc4wp_honeypot",
+              "description": "_mc4wp_honeypot",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "_mc4wp_honeypot"
+            },
+            "_mc4wp_form_id": {
+              "field_name": "_mc4wp_form_id",
+              "description": "Leave this field empty if you're human",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "_mc4wp_form_id"
+            },
+            "_mc4wp_form_element_id": {
+              "field_name": "_mc4wp_form_element_id",
+              "description": "Leave this field empty if you're human",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "_mc4wp_form_element_id"
+            }
+          }
+        },
+        "AF_Petinsurance_form_24": {
+          "form_metadata": {
+            "form_name": "AF_Petinsurance_form_24",
+            "form_type": "General Form",
+            "source_file": "AF_Petinsurance_form_24.json",
+            "last_updated": "2025-09-14T00:27:06.080273",
+            "fields_count": 3
+          },
+          "fields": {
+            "s": {
+              "field_name": "s",
+              "description": "Type and hit enter...",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "s"
+            }
+          }
+        },
+        "AF_Petinsurance_form_25": {
+          "form_metadata": {
+            "form_name": "AF_Petinsurance_form_25",
+            "form_type": "Quote Form",
+            "source_file": "AF_Petinsurance_form_25.json",
+            "last_updated": "2025-09-14T00:27:06.084515",
+            "fields_count": 9
+          },
+          "fields": {
+            "ifirstname": {
+              "field_name": "ifirstname",
+              "description": "Full Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "iFirstname"
+            },
+            "iemailaddress": {
+              "field_name": "iemailaddress",
+              "description": "Email Address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "iEmailAddress"
+            },
+            "imobilenumber": {
+              "field_name": "imobilenumber",
+              "description": "Contact Number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "iMobileNumber"
+            }
+          }
+        },
+        "AF_Petinsurance_form_26": {
+          "form_metadata": {
+            "form_name": "AF_Petinsurance_form_26",
+            "form_type": "General Form",
+            "source_file": "AF_Petinsurance_form_26.json",
+            "last_updated": "2025-09-14T00:27:06.089019",
+            "fields_count": 15
+          },
+          "fields": {
+            "name": {
+              "field_name": "name",
+              "description": "Name...",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "NAME"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email...",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "EMAIL"
+            },
+            "_mc4wp_honeypot": {
+              "field_name": "_mc4wp_honeypot",
+              "description": "_mc4wp_honeypot",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "_mc4wp_honeypot"
+            },
+            "_mc4wp_form_id": {
+              "field_name": "_mc4wp_form_id",
+              "description": "Leave this field empty if you're human",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "_mc4wp_form_id"
+            },
+            "_mc4wp_form_element_id": {
+              "field_name": "_mc4wp_form_element_id",
+              "description": "Leave this field empty if you're human",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "_mc4wp_form_element_id"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 8,
+          "Personal Information": 3,
+          "Contact Information": 4
+        },
+        "data_type_distribution": {
+          "string": 13,
+          "email": 2
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "MediPet": {
+      "insurer_info": {
+        "name": "MediPet",
+        "region": "AF",
+        "forms_count": 8,
+        "fields_count": 90,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "AF_MediPet_form_27": {
+          "form_metadata": {
+            "form_name": "AF_MediPet_form_27",
+            "form_type": "General Form",
+            "source_file": "AF_MediPet_form_27.json",
+            "last_updated": "2025-09-14T00:27:18.643440",
+            "fields_count": 3
+          },
+          "fields": {
+            "s": {
+              "field_name": "s",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "s"
+            }
+          }
+        },
+        "AF_MediPet_form_28": {
+          "form_metadata": {
+            "form_name": "AF_MediPet_form_28",
+            "form_type": "General Form",
+            "source_file": "AF_MediPet_form_28.json",
+            "last_updated": "2025-09-14T00:27:18.645911",
+            "fields_count": 15
+          },
+          "fields": {
+            "input_1": {
+              "field_name": "input_1",
+              "description": "First Name ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_1"
+            },
+            "input_3": {
+              "field_name": "input_3",
+              "description": "Surname ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_3"
+            },
+            "input_4": {
+              "field_name": "input_4",
+              "description": "Email ",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_4"
+            },
+            "gform_submit_button_1": {
+              "field_name": "gform_submit_button_1",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_submit_button_1"
+            },
+            "gform_unique_id": {
+              "field_name": "gform_unique_id",
+              "description": "gform_unique_id",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_unique_id"
+            }
+          }
+        },
+        "AF_MediPet_form_29": {
+          "form_metadata": {
+            "form_name": "AF_MediPet_form_29",
+            "form_type": "General Form",
+            "source_file": "AF_MediPet_form_29.json",
+            "last_updated": "2025-09-14T00:27:25.179196",
+            "fields_count": 3
+          },
+          "fields": {
+            "s": {
+              "field_name": "s",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "s"
+            }
+          }
+        },
+        "AF_MediPet_form_30": {
+          "form_metadata": {
+            "form_name": "AF_MediPet_form_30",
+            "form_type": "General Form",
+            "source_file": "AF_MediPet_form_30.json",
+            "last_updated": "2025-09-14T00:27:25.185872",
+            "fields_count": 21
+          },
+          "fields": {
+            "input_1": {
+              "field_name": "input_1",
+              "description": "First Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_1"
+            },
+            "input_2": {
+              "field_name": "input_2",
+              "description": "Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_2"
+            },
+            "input_3": {
+              "field_name": "input_3",
+              "description": "Email",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_3"
+            },
+            "input_4": {
+              "field_name": "input_4",
+              "description": "Phone",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_4"
+            },
+            "input_5": {
+              "field_name": "input_5",
+              "description": "Your Message",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_5"
+            },
+            "gform_submit_button_3": {
+              "field_name": "gform_submit_button_3",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_submit_button_3"
+            },
+            "gform_unique_id": {
+              "field_name": "gform_unique_id",
+              "description": "gform_unique_id",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_unique_id"
+            }
+          }
+        },
+        "AF_MediPet_form_31": {
+          "form_metadata": {
+            "form_name": "AF_MediPet_form_31",
+            "form_type": "General Form",
+            "source_file": "AF_MediPet_form_31.json",
+            "last_updated": "2025-09-14T00:27:28.960166",
+            "fields_count": 3
+          },
+          "fields": {
+            "s": {
+              "field_name": "s",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "s"
+            }
+          }
+        },
+        "AF_MediPet_form_32": {
+          "form_metadata": {
+            "form_name": "AF_MediPet_form_32",
+            "form_type": "General Form",
+            "source_file": "AF_MediPet_form_32.json",
+            "last_updated": "2025-09-14T00:27:28.962582",
+            "fields_count": 21
+          },
+          "fields": {
+            "input_1": {
+              "field_name": "input_1",
+              "description": "First Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_1"
+            },
+            "input_2": {
+              "field_name": "input_2",
+              "description": "Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_2"
+            },
+            "input_3": {
+              "field_name": "input_3",
+              "description": "Email",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_3"
+            },
+            "input_4": {
+              "field_name": "input_4",
+              "description": "Phone",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_4"
+            },
+            "input_5": {
+              "field_name": "input_5",
+              "description": "Your Message",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_5"
+            },
+            "gform_submit_button_3": {
+              "field_name": "gform_submit_button_3",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_submit_button_3"
+            },
+            "gform_unique_id": {
+              "field_name": "gform_unique_id",
+              "description": "gform_unique_id",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_unique_id"
+            }
+          }
+        },
+        "AF_MediPet_form_33": {
+          "form_metadata": {
+            "form_name": "AF_MediPet_form_33",
+            "form_type": "General Form",
+            "source_file": "AF_MediPet_form_33.json",
+            "last_updated": "2025-09-14T00:27:33.718852",
+            "fields_count": 3
+          },
+          "fields": {
+            "s": {
+              "field_name": "s",
+              "description": "Search",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "s"
+            }
+          }
+        },
+        "AF_MediPet_form_34": {
+          "form_metadata": {
+            "form_name": "AF_MediPet_form_34",
+            "form_type": "General Form",
+            "source_file": "AF_MediPet_form_34.json",
+            "last_updated": "2025-09-14T00:27:33.723025",
+            "fields_count": 21
+          },
+          "fields": {
+            "input_1": {
+              "field_name": "input_1",
+              "description": "First Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_1"
+            },
+            "input_2": {
+              "field_name": "input_2",
+              "description": "Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_2"
+            },
+            "input_3": {
+              "field_name": "input_3",
+              "description": "Email",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_3"
+            },
+            "input_4": {
+              "field_name": "input_4",
+              "description": "Phone",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_4"
+            },
+            "input_5": {
+              "field_name": "input_5",
+              "description": "Your Message",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_5"
+            },
+            "gform_submit_button_3": {
+              "field_name": "gform_submit_button_3",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_submit_button_3"
+            },
+            "gform_unique_id": {
+              "field_name": "gform_unique_id",
+              "description": "gform_unique_id",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_unique_id"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 15,
+          "Personal Information": 8,
+          "Contact Information": 7
+        },
+        "data_type_distribution": {
+          "string": 20,
+          "email": 4,
+          "phone": 3,
+          "text": 3
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "PawPaw Pets": {
+      "insurer_info": {
+        "name": "PawPaw Pets",
+        "region": "AF",
+        "forms_count": 1,
+        "fields_count": 63,
+        "form_types": [
+          "Quote Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "Pet Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "AF_PawPaw Pets_form_35": {
+          "form_metadata": {
+            "form_name": "AF_PawPaw Pets_form_35",
+            "form_type": "Quote Form",
+            "source_file": "AF_PawPaw Pets_form_35.json",
+            "last_updated": "2025-09-14T00:27:56.339258",
+            "fields_count": 63
+          },
+          "fields": {
+            "partial_entry_id": {
+              "field_name": "partial_entry_id",
+              "description": "Your name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "partial_entry_id"
+            },
+            "input_10": {
+              "field_name": "input_10",
+              "description": "Your name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "input_10"
+            },
+            "input_12": {
+              "field_name": "input_12",
+              "description": "Email address",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_12"
+            },
+            "input_13": {
+              "field_name": "input_13",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "input_13"
+            },
+            "input_14": {
+              "field_name": "input_14",
+              "description": "Morning",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_14"
+            },
+            "gform_next_button_5_9": {
+              "field_name": "gform_next_button_5_9",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_next_button_5_9"
+            },
+            "input_7": {
+              "field_name": "input_7",
+              "description": "Comprehensive Plan",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_7"
+            },
+            "input_2": {
+              "field_name": "input_2",
+              "description": "Cat",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "input_2"
+            },
+            "input_3": {
+              "field_name": "input_3",
+              "description": "Pet name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "input_3"
+            },
+            "input_25": {
+              "field_name": "input_25",
+              "description": "Age",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_25"
+            },
+            "input_23": {
+              "field_name": "input_23",
+              "description": "Dog breed",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.dog",
+              "grouped_category": "Pet Information",
+              "original_field_name": "input_23"
+            },
+            "input_24": {
+              "field_name": "input_24",
+              "description": "Cat breed",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "input_24"
+            },
+            "input_6": {
+              "field_name": "input_6",
+              "description": "How long have you had this pet?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "input_6"
+            },
+            "input_27": {
+              "field_name": "input_27",
+              "description": "Platinum: 15% of claim, min. R250, All Gastro-Intestinal related conditions excess – 15% or min. R500 per claim",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_27"
+            },
+            "input_36": {
+              "field_name": "input_36",
+              "description": "Yes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_36"
+            },
+            "input_37": {
+              "field_name": "input_37",
+              "description": "Yes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_37"
+            },
+            "gform_previous_button_5_20": {
+              "field_name": "gform_previous_button_5_20",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_previous_button_5_20"
+            },
+            "gform_next_button_5_20": {
+              "field_name": "gform_next_button_5_20",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_next_button_5_20"
+            },
+            "input_40": {
+              "field_name": "input_40",
+              "description": "X/Twitter",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "input_40"
+            },
+            "gform_previous_button_5": {
+              "field_name": "gform_previous_button_5",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_previous_button_5"
+            },
+            "gform_unique_id": {
+              "field_name": "gform_unique_id",
+              "description": "gform_unique_id",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "gform_unique_id"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "Personal Information": 2,
+          "Contact Information": 2,
+          "General": 12,
+          "Pet Information": 5
+        },
+        "data_type_distribution": {
+          "string": 11,
+          "email": 1,
+          "enum": 9
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "1Stforwomen": {
+      "insurer_info": {
+        "name": "1Stforwomen",
+        "region": "AF",
+        "forms_count": 5,
+        "fields_count": 45,
+        "form_types": [
+          "Quote Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "AF_1Stforwomen_form_36": {
+          "form_metadata": {
+            "form_name": "AF_1Stforwomen_form_36",
+            "form_type": "Quote Form",
+            "source_file": "AF_1Stforwomen_form_36.json",
+            "last_updated": "2025-09-14T00:29:20.776944",
+            "fields_count": 9
+          },
+          "fields": {
+            "reasonoptions": {
+              "field_name": "reasonoptions",
+              "description": "ReasonOptions",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "ReasonOptions"
+            },
+            "fullnameinput": {
+              "field_name": "fullnameinput",
+              "description": "Name and Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "FullNameInput"
+            },
+            "contactnumberinput": {
+              "field_name": "contactnumberinput",
+              "description": "Contact Number",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "ContactNumberInput"
+            }
+          }
+        },
+        "AF_1Stforwomen_form_37": {
+          "form_metadata": {
+            "form_name": "AF_1Stforwomen_form_37",
+            "form_type": "Quote Form",
+            "source_file": "AF_1Stforwomen_form_37.json",
+            "last_updated": "2025-09-14T00:29:27.015185",
+            "fields_count": 9
+          },
+          "fields": {
+            "reasonoptions": {
+              "field_name": "reasonoptions",
+              "description": "ReasonOptions",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "ReasonOptions"
+            },
+            "fullnameinput": {
+              "field_name": "fullnameinput",
+              "description": "Name and Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "FullNameInput"
+            },
+            "contactnumberinput": {
+              "field_name": "contactnumberinput",
+              "description": "Contact Number",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "ContactNumberInput"
+            }
+          }
+        },
+        "AF_1Stforwomen_form_38": {
+          "form_metadata": {
+            "form_name": "AF_1Stforwomen_form_38",
+            "form_type": "Quote Form",
+            "source_file": "AF_1Stforwomen_form_38.json",
+            "last_updated": "2025-09-14T00:29:36.144087",
+            "fields_count": 9
+          },
+          "fields": {
+            "reasonoptions": {
+              "field_name": "reasonoptions",
+              "description": "ReasonOptions",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "ReasonOptions"
+            },
+            "fullnameinput": {
+              "field_name": "fullnameinput",
+              "description": "Name and Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "FullNameInput"
+            },
+            "contactnumberinput": {
+              "field_name": "contactnumberinput",
+              "description": "Contact Number",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "ContactNumberInput"
+            }
+          }
+        },
+        "AF_1Stforwomen_form_39": {
+          "form_metadata": {
+            "form_name": "AF_1Stforwomen_form_39",
+            "form_type": "Quote Form",
+            "source_file": "AF_1Stforwomen_form_39.json",
+            "last_updated": "2025-09-14T00:29:42.921953",
+            "fields_count": 9
+          },
+          "fields": {
+            "reasonoptions": {
+              "field_name": "reasonoptions",
+              "description": "ReasonOptions",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "ReasonOptions"
+            },
+            "fullnameinput": {
+              "field_name": "fullnameinput",
+              "description": "Name and Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "FullNameInput"
+            },
+            "contactnumberinput": {
+              "field_name": "contactnumberinput",
+              "description": "Contact Number",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "ContactNumberInput"
+            }
+          }
+        },
+        "AF_1Stforwomen_form_40": {
+          "form_metadata": {
+            "form_name": "AF_1Stforwomen_form_40",
+            "form_type": "Quote Form",
+            "source_file": "AF_1Stforwomen_form_40.json",
+            "last_updated": "2025-09-14T00:29:48.348420",
+            "fields_count": 9
+          },
+          "fields": {
+            "reasonoptions": {
+              "field_name": "reasonoptions",
+              "description": "ReasonOptions",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "ReasonOptions"
+            },
+            "fullnameinput": {
+              "field_name": "fullnameinput",
+              "description": "Name and Surname",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "FullNameInput"
+            },
+            "contactnumberinput": {
+              "field_name": "contactnumberinput",
+              "description": "Contact Number",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "ContactNumberInput"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 5,
+          "Personal Information": 5,
+          "Contact Information": 5
+        },
+        "data_type_distribution": {
+          "enum": 5,
+          "string": 5,
+          "phone": 5
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "enum"
+      }
+    },
+    "Hollard": {
+      "insurer_info": {
+        "name": "Hollard",
+        "region": "AF",
+        "forms_count": 1,
+        "fields_count": 18,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "AF_Hollard_form_41": {
+          "form_metadata": {
+            "form_name": "AF_Hollard_form_41",
+            "form_type": "General Form",
+            "source_file": "AF_Hollard_form_41.json",
+            "last_updated": "2025-09-14T00:30:37.424487",
+            "fields_count": 18
+          },
+          "fields": {
+            "name": {
+              "field_name": "name",
+              "description": "Name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "name"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "contactnumber": {
+              "field_name": "contactnumber",
+              "description": "Contact number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contactNumber"
+            },
+            "idnumber": {
+              "field_name": "idnumber",
+              "description": "ID number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "idNumber"
+            },
+            "dropdown-basic": {
+              "field_name": "dropdown-basic",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "dropdown-basic"
+            },
+            "freetextfield": {
+              "field_name": "freetextfield",
+              "description": "freeTextField",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "freeTextField"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "Personal Information": 1,
+          "Contact Information": 2,
+          "General": 3
+        },
+        "data_type_distribution": {
+          "string": 5,
+          "text": 1
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    }
+  },
+  "field_definitions": {
+    "first-name": {
+      "field_name": "first-name",
+      "common_description": "Name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 21,
+      "insurers_using": [
+        "Santam"
+      ],
+      "variations": [
+        {
+          "description": "first-name",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "first-name",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "first-name",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "first-name",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "first-name",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "first-name",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        }
+      ],
+      "popularity_score": 0.14285714285714285
+    },
+    "surname": {
+      "field_name": "surname",
+      "common_description": "Last name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 21,
+      "insurers_using": [
+        "Santam"
+      ],
+      "variations": [
+        {
+          "description": "surname",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "surname",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "surname",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "surname",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "surname",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "surname",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        }
+      ],
+      "popularity_score": 0.14285714285714285
+    },
+    "email-address": {
+      "field_name": "email-address",
+      "common_description": "E-mail address",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 21,
+      "insurers_using": [
+        "Santam"
+      ],
+      "variations": [
+        {
+          "description": "email-address",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "email-address",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "email-address",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "email-address",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "email-address",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "email-address",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        }
+      ],
+      "popularity_score": 0.14285714285714285
+    },
+    "phone-number": {
+      "field_name": "phone-number",
+      "common_description": "Phone number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 21,
+      "insurers_using": [
+        "Santam"
+      ],
+      "variations": [
+        {
+          "description": "phone-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "phone-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "phone-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "phone-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "phone-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "phone-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        }
+      ],
+      "popularity_score": 0.14285714285714285
+    },
+    "id-number": {
+      "field_name": "id-number",
+      "common_description": "ID number",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 21,
+      "insurers_using": [
+        "Santam"
+      ],
+      "variations": [
+        {
+          "description": "id-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "id-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "id-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "id-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "id-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "id-number",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        }
+      ],
+      "popularity_score": 0.14285714285714285
+    },
+    "call-me-back-menu-popup-t-and-c": {
+      "field_name": "call-me-back-menu-popup-t-and-c",
+      "common_description": "I agree to the Terms & conditions, which includes a credit check that will be performed on submission.",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 21,
+      "insurers_using": [
+        "Santam"
+      ],
+      "variations": [
+        {
+          "description": "I agree to the Terms & conditions, which might include a credit check upon submission.",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "I agree to the Terms & conditions, which might include a credit check upon submission.",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "I agree to the Terms & conditions, which might include a credit check upon submission.",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "I agree to the Terms & conditions, which might include a credit check upon submission.",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        },
+        {
+          "description": "I agree to the Terms & conditions, which might include a credit check upon submission.",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_2"
+        },
+        {
+          "description": "I agree to the Terms & conditions, which might include a credit check upon submission.",
+          "insurer": "Santam",
+          "form": "AF_Santam_form_4"
+        }
+      ],
+      "popularity_score": 0.14285714285714285
+    },
+    "call-me-back-menu-popup-submit": {
+      "field_name": "call-me-back-menu-popup-submit",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 15,
+      "insurers_using": [
+        "Santam"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "call-me-back-menu-popup-submit1": {
+      "field_name": "call-me-back-menu-popup-submit1",
+      "common_description": "Call me back",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Santam"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "search": {
+      "field_name": "search",
+      "common_description": "Search",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 27,
+      "insurers_using": [
+        "MiWay"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "firstname": {
+      "field_name": "firstname",
+      "common_description": "First name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 15,
+      "insurers_using": [
+        "MiWay"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "lastname": {
+      "field_name": "lastname",
+      "common_description": "Surname",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 15,
+      "insurers_using": [
+        "MiWay"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "contactnumber": {
+      "field_name": "contactnumber",
+      "common_description": "Contact Number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 18,
+      "insurers_using": [
+        "MiWay",
+        "Hollard"
+      ],
+      "variations": [
+        {
+          "description": "Contact number",
+          "insurer": "Hollard",
+          "form": "AF_Hollard_form_41"
+        },
+        {
+          "description": "Contact number",
+          "insurer": "Hollard",
+          "form": "AF_Hollard_form_41"
+        },
+        {
+          "description": "Contact number",
+          "insurer": "Hollard",
+          "form": "AF_Hollard_form_41"
+        }
+      ],
+      "popularity_score": 0.2857142857142857
+    },
+    "email": {
+      "field_name": "email",
+      "common_description": "Email",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 12,
+      "insurers_using": [
+        "MiWay",
+        "Petinsurance",
+        "Hollard"
+      ],
+      "variations": [
+        {
+          "description": "Email...",
+          "insurer": "Petinsurance",
+          "form": "AF_Petinsurance_form_23"
+        },
+        {
+          "description": "Email...",
+          "insurer": "Petinsurance",
+          "form": "AF_Petinsurance_form_26"
+        },
+        {
+          "description": "Email...",
+          "insurer": "Petinsurance",
+          "form": "AF_Petinsurance_form_23"
+        },
+        {
+          "description": "Email...",
+          "insurer": "Petinsurance",
+          "form": "AF_Petinsurance_form_26"
+        },
+        {
+          "description": "Email...",
+          "insurer": "Petinsurance",
+          "form": "AF_Petinsurance_form_23"
+        },
+        {
+          "description": "Email...",
+          "insurer": "Petinsurance",
+          "form": "AF_Petinsurance_form_26"
+        }
+      ],
+      "popularity_score": 0.42857142857142855
+    },
+    "message": {
+      "field_name": "message",
+      "common_description": "message",
+      "common_data_type": "string",
+      "category": "Pet Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "MiWay"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "s": {
+      "field_name": "s",
+      "common_description": "Type and hit enter...",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 18,
+      "insurers_using": [
+        "Petinsurance",
+        "MediPet"
+      ],
+      "variations": [
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_27"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_29"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_31"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_33"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_27"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_29"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_31"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_33"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_27"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_29"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_31"
+        },
+        {
+          "description": "Search",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_33"
+        }
+      ],
+      "popularity_score": 0.2857142857142857
+    },
+    "name": {
+      "field_name": "name",
+      "common_description": "Name...",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 9,
+      "insurers_using": [
+        "Petinsurance",
+        "Hollard"
+      ],
+      "variations": [
+        {
+          "description": "Name",
+          "insurer": "Hollard",
+          "form": "AF_Hollard_form_41"
+        },
+        {
+          "description": "Name",
+          "insurer": "Hollard",
+          "form": "AF_Hollard_form_41"
+        },
+        {
+          "description": "Name",
+          "insurer": "Hollard",
+          "form": "AF_Hollard_form_41"
+        }
+      ],
+      "popularity_score": 0.2857142857142857
+    },
+    "_mc4wp_honeypot": {
+      "field_name": "_mc4wp_honeypot",
+      "common_description": "_mc4wp_honeypot",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Petinsurance"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "_mc4wp_form_id": {
+      "field_name": "_mc4wp_form_id",
+      "common_description": "Leave this field empty if you're human",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Petinsurance"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "_mc4wp_form_element_id": {
+      "field_name": "_mc4wp_form_element_id",
+      "common_description": "Leave this field empty if you're human",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Petinsurance"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "ifirstname": {
+      "field_name": "ifirstname",
+      "common_description": "Full Name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Petinsurance"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "iemailaddress": {
+      "field_name": "iemailaddress",
+      "common_description": "Email Address",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Petinsurance"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "imobilenumber": {
+      "field_name": "imobilenumber",
+      "common_description": "Contact Number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Petinsurance"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_1": {
+      "field_name": "input_1",
+      "common_description": "First Name ",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 12,
+      "insurers_using": [
+        "MediPet"
+      ],
+      "variations": [
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        },
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        },
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "First Name",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        }
+      ],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_3": {
+      "field_name": "input_3",
+      "common_description": "Surname ",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 15,
+      "insurers_using": [
+        "PawPaw Pets",
+        "MediPet"
+      ],
+      "variations": [
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        },
+        {
+          "description": "Pet name",
+          "insurer": "PawPaw Pets",
+          "form": "AF_PawPaw Pets_form_35"
+        },
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        },
+        {
+          "description": "Pet name",
+          "insurer": "PawPaw Pets",
+          "form": "AF_PawPaw Pets_form_35"
+        },
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "Email",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        },
+        {
+          "description": "Pet name",
+          "insurer": "PawPaw Pets",
+          "form": "AF_PawPaw Pets_form_35"
+        }
+      ],
+      "popularity_score": 0.2857142857142857
+    },
+    "input_4": {
+      "field_name": "input_4",
+      "common_description": "Email ",
+      "common_data_type": "email",
+      "category": "Contact Information",
+      "usage_count": 12,
+      "insurers_using": [
+        "MediPet"
+      ],
+      "variations": [
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        },
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        },
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_30"
+        },
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_32"
+        },
+        {
+          "description": "Phone",
+          "insurer": "MediPet",
+          "form": "AF_MediPet_form_34"
+        }
+      ],
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_submit_button_1": {
+      "field_name": "gform_submit_button_1",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "MediPet"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_unique_id": {
+      "field_name": "gform_unique_id",
+      "common_description": "gform_unique_id",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 15,
+      "insurers_using": [
+        "PawPaw Pets",
+        "MediPet"
+      ],
+      "variations": [],
+      "popularity_score": 0.2857142857142857
+    },
+    "input_2": {
+      "field_name": "input_2",
+      "common_description": "Surname",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 12,
+      "insurers_using": [
+        "PawPaw Pets",
+        "MediPet"
+      ],
+      "variations": [
+        {
+          "description": "Cat",
+          "insurer": "PawPaw Pets",
+          "form": "AF_PawPaw Pets_form_35"
+        },
+        {
+          "description": "Cat",
+          "insurer": "PawPaw Pets",
+          "form": "AF_PawPaw Pets_form_35"
+        },
+        {
+          "description": "Cat",
+          "insurer": "PawPaw Pets",
+          "form": "AF_PawPaw Pets_form_35"
+        }
+      ],
+      "popularity_score": 0.2857142857142857
+    },
+    "input_5": {
+      "field_name": "input_5",
+      "common_description": "Your Message",
+      "common_data_type": "text",
+      "category": "General",
+      "usage_count": 9,
+      "insurers_using": [
+        "MediPet"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_submit_button_3": {
+      "field_name": "gform_submit_button_3",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 9,
+      "insurers_using": [
+        "MediPet"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "partial_entry_id": {
+      "field_name": "partial_entry_id",
+      "common_description": "Your name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_10": {
+      "field_name": "input_10",
+      "common_description": "Your name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_12": {
+      "field_name": "input_12",
+      "common_description": "Email address",
+      "common_data_type": "email",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_13": {
+      "field_name": "input_13",
+      "common_description": "Phone number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_14": {
+      "field_name": "input_14",
+      "common_description": "Morning",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_next_button_5_9": {
+      "field_name": "gform_next_button_5_9",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_7": {
+      "field_name": "input_7",
+      "common_description": "Comprehensive Plan",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_25": {
+      "field_name": "input_25",
+      "common_description": "Age",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_23": {
+      "field_name": "input_23",
+      "common_description": "Dog breed",
+      "common_data_type": "enum",
+      "category": "Pet Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_24": {
+      "field_name": "input_24",
+      "common_description": "Cat breed",
+      "common_data_type": "enum",
+      "category": "Pet Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_6": {
+      "field_name": "input_6",
+      "common_description": "How long have you had this pet?",
+      "common_data_type": "string",
+      "category": "Pet Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_27": {
+      "field_name": "input_27",
+      "common_description": "Platinum: 15% of claim, min. R250, All Gastro-Intestinal related conditions excess – 15% or min. R500 per claim",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_36": {
+      "field_name": "input_36",
+      "common_description": "Yes",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_37": {
+      "field_name": "input_37",
+      "common_description": "Yes",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_previous_button_5_20": {
+      "field_name": "gform_previous_button_5_20",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_next_button_5_20": {
+      "field_name": "gform_next_button_5_20",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "input_40": {
+      "field_name": "input_40",
+      "common_description": "X/Twitter",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "gform_previous_button_5": {
+      "field_name": "gform_previous_button_5",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "PawPaw Pets"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "reasonoptions": {
+      "field_name": "reasonoptions",
+      "common_description": "ReasonOptions",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 15,
+      "insurers_using": [
+        "1Stforwomen"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "fullnameinput": {
+      "field_name": "fullnameinput",
+      "common_description": "Name and Surname",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 15,
+      "insurers_using": [
+        "1Stforwomen"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "contactnumberinput": {
+      "field_name": "contactnumberinput",
+      "common_description": "Contact Number",
+      "common_data_type": "phone",
+      "category": "Contact Information",
+      "usage_count": 15,
+      "insurers_using": [
+        "1Stforwomen"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "idnumber": {
+      "field_name": "idnumber",
+      "common_description": "ID number",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Hollard"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "dropdown-basic": {
+      "field_name": "dropdown-basic",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Hollard"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    },
+    "freetextfield": {
+      "field_name": "freetextfield",
+      "common_description": "freeTextField",
+      "common_data_type": "text",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Hollard"
+      ],
+      "variations": [],
+      "popularity_score": 0.14285714285714285
+    }
+  },
+  "statistics": {
+    "total_insurers": 7,
+    "total_forms": 41,
+    "total_fields": 54,
+    "form_type_distribution": {
+      "General Form": 276,
+      "Claim Form": 30,
+      "Quote Form": 180
+    },
+    "data_type_distribution": {
+      "string": 366,
+      "boolean": 21,
+      "email": 21,
+      "phone": 24,
+      "text": 12,
+      "enum": 42
+    },
+    "category_distribution": {
+      "Personal Information": 129,
+      "Contact Information": 120,
+      "General": 219,
+      "Pet Information": 18
+    }
+  }
+}

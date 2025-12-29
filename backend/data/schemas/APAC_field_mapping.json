@@ -1,0 +1,986 @@
+{
+  "region": "APAC",
+  "generated_at": "2025-09-14T11:13:05.723052",
+  "field_mappings": {
+    "_guidevaluemap": {
+      "standard_name": "_guidevaluemap",
+      "category": "General",
+      "data_type": "string",
+      "description": "_guideValueMap",
+      "usage_frequency": 15,
+      "insurers_count": 2,
+      "popularity_score": 0.2222222222222222
+    },
+    "productinterest": {
+      "standard_name": "productinterest",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Product",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "owner": {
+      "standard_name": "owner",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Owner",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "firstname": {
+      "standard_name": "firstname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First name",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "lastname": {
+      "standard_name": "lastname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Last name",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "email": {
+      "standard_name": "email",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Email",
+      "usage_frequency": 15,
+      "insurers_count": 3,
+      "popularity_score": 0.3333333333333333
+    },
+    "phone": {
+      "standard_name": "phone",
+      "category": "Contact Information",
+      "data_type": "phone",
+      "description": "Contact number",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "isclaimrelated": {
+      "standard_name": "isclaimrelated",
+      "category": "Claims Information",
+      "data_type": "enum",
+      "description": "",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "claimnumber": {
+      "standard_name": "claimnumber",
+      "category": "Claims Information",
+      "data_type": "string",
+      "description": "Claim number",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "aamicustomer": {
+      "standard_name": "aamicustomer",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "policynumber": {
+      "standard_name": "policynumber",
+      "category": "Policy Information",
+      "data_type": "string",
+      "description": "Policy number",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "dob": {
+      "standard_name": "dob",
+      "category": "General",
+      "data_type": "date",
+      "description": "Date of Birth",
+      "usage_frequency": 12,
+      "insurers_count": 2,
+      "popularity_score": 0.2222222222222222
+    },
+    "vehiclereg": {
+      "standard_name": "vehiclereg",
+      "category": "General",
+      "data_type": "string",
+      "description": "Vehicle registration",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "address": {
+      "standard_name": "address",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Address",
+      "usage_frequency": 12,
+      "insurers_count": 2,
+      "popularity_score": 0.2222222222222222
+    },
+    "state": {
+      "standard_name": "state",
+      "category": "Contact Information",
+      "data_type": "enum",
+      "description": "State",
+      "usage_frequency": 12,
+      "insurers_count": 2,
+      "popularity_score": 0.2222222222222222
+    },
+    "message": {
+      "standard_name": "message",
+      "category": "Pet Information",
+      "data_type": "text",
+      "description": "Message",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "submit": {
+      "standard_name": "submit",
+      "category": "General",
+      "data_type": "string",
+      "description": "submit",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "query": {
+      "standard_name": "query",
+      "category": "General",
+      "data_type": "string",
+      "description": "What can we help you with?",
+      "usage_frequency": 15,
+      "insurers_count": 3,
+      "popularity_score": 0.3333333333333333
+    },
+    "submit-km-search": {
+      "standard_name": "submit-km-search",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guidedropdownlist___jqname": {
+      "standard_name": "guidecontainer-rootpanel-guidedropdownlist___jqname",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "Type of enquiry",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guidedropdownlist_1870588796___jqname": {
+      "standard_name": "guidecontainer-rootpanel-guidedropdownlist_1870588796___jqname",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "Product",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "name": {
+      "standard_name": "name",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Policy number (preferred)",
+      "usage_frequency": 12,
+      "insurers_count": 3,
+      "popularity_score": 0.3333333333333333
+    },
+    "guidecontainer-rootpanel-panel_191182403-panel_995645457-guideradiobutton___jqname": {
+      "standard_name": "guidecontainer-rootpanel-panel_191182403-panel_995645457-guideradiobutton___jqname",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-panel_191182403-panel-guidedatepicker___jqname": {
+      "standard_name": "guidecontainer-rootpanel-panel_191182403-panel-guidedatepicker___jqname",
+      "category": "Personal Information",
+      "data_type": "date",
+      "description": "Date of Birth",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-panel_623663662-guidedropdownlist___jqname": {
+      "standard_name": "guidecontainer-rootpanel-panel_623663662-guidedropdownlist___jqname",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "State",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "privacy": {
+      "standard_name": "privacy",
+      "category": "General",
+      "data_type": "boolean",
+      "description": "",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-submit___jqname": {
+      "standard_name": "guidecontainer-rootpanel-submit___jqname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Submit",
+      "usage_frequency": 9,
+      "insurers_count": 2,
+      "popularity_score": 0.2222222222222222
+    },
+    "guidecontainer-rootpanel-guideradiobutton___jqname": {
+      "standard_name": "guidecontainer-rootpanel-guideradiobutton___jqname",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "Complaint",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guideradiobutton_883659352___jqname": {
+      "standard_name": "guidecontainer-rootpanel-guideradiobutton_883659352___jqname",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "Yes",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guideradiobutton_1757412498___jqname": {
+      "standard_name": "guidecontainer-rootpanel-guideradiobutton_1757412498___jqname",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "Yes",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guidetextbox_356141857___widget": {
+      "standard_name": "guidecontainer-rootpanel-guidetextbox_356141857___widget",
+      "category": "General",
+      "data_type": "string",
+      "description": "Membership number",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guideradiobutton_192259480___jqname": {
+      "standard_name": "guidecontainer-rootpanel-guideradiobutton_192259480___jqname",
+      "category": "Personal Information",
+      "data_type": "enum",
+      "description": "Miss",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "fname": {
+      "standard_name": "fname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First name",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "lname": {
+      "standard_name": "lname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Last name",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guidetextbox_1605789194___jqname": {
+      "standard_name": "guidecontainer-rootpanel-guidetextbox_1605789194___jqname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Date of birth",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "city": {
+      "standard_name": "city",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Suburb/town",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "zip": {
+      "standard_name": "zip",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Postcode",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guidetextbox_2141180514___widget": {
+      "standard_name": "guidecontainer-rootpanel-guidetextbox_2141180514___widget",
+      "category": "General",
+      "data_type": "text",
+      "description": "Please provide details of your feedback, general enquiry or complaint.",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "guidecontainer-rootpanel-guidetextbox___widget": {
+      "standard_name": "guidecontainer-rootpanel-guidetextbox___widget",
+      "category": "General",
+      "data_type": "text",
+      "description": "What is your preferred outcome?",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "company": {
+      "standard_name": "company",
+      "category": "General",
+      "data_type": "string",
+      "description": "company",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "numemployees": {
+      "standard_name": "numemployees",
+      "category": "General",
+      "data_type": "enum",
+      "description": "numEmployees",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "existingplan": {
+      "standard_name": "existingplan",
+      "category": "Policy Information",
+      "data_type": "enum",
+      "description": "Yes",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "currentprovider": {
+      "standard_name": "currentprovider",
+      "category": "General",
+      "data_type": "string",
+      "description": "currentProvider",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "plantype": {
+      "standard_name": "plantype",
+      "category": "Policy Information",
+      "data_type": "enum",
+      "description": "Partially funded",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "number": {
+      "standard_name": "number",
+      "category": "General",
+      "data_type": "string",
+      "description": "number",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "role": {
+      "standard_name": "role",
+      "category": "General",
+      "data_type": "string",
+      "description": "role",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "information": {
+      "standard_name": "information",
+      "category": "General",
+      "data_type": "text",
+      "description": "information",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "s": {
+      "standard_name": "s",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search",
+      "usage_frequency": 12,
+      "insurers_count": 2,
+      "popularity_score": 0.2222222222222222
+    },
+    "email id": {
+      "standard_name": "email id",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Enter email ID",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "nri": {
+      "standard_name": "nri",
+      "category": "General",
+      "data_type": "enum",
+      "description": "nri",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "needformname": {
+      "standard_name": "needformname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Enter full name",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "needformmobile": {
+      "standard_name": "needformmobile",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Enter Mobile Number",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "consentttecountrymob": {
+      "standard_name": "consentttecountrymob",
+      "category": "Contact Information",
+      "data_type": "boolean",
+      "description": "consentttecountrymob",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "consentttecountry": {
+      "standard_name": "consentttecountry",
+      "category": "Contact Information",
+      "data_type": "boolean",
+      "description": "consentttecountry",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "ticpremiumconsent": {
+      "standard_name": "ticpremiumconsent",
+      "category": "Policy Information",
+      "data_type": "boolean",
+      "description": "ticpremiumconsent",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "toggle": {
+      "standard_name": "toggle",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Yes",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "fullname": {
+      "standard_name": "fullname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Name",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "mobileno": {
+      "standard_name": "mobileno",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Mobile number",
+      "usage_frequency": 15,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "disclaimerform": {
+      "standard_name": "disclaimerform",
+      "category": "Claims Information",
+      "data_type": "boolean",
+      "description": "disclaimerform",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "alphaid": {
+      "standard_name": "alphaid",
+      "category": "General",
+      "data_type": "string",
+      "description": "alphaId",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "redirectiontoken": {
+      "standard_name": "redirectiontoken",
+      "category": "General",
+      "data_type": "string",
+      "description": "redirectionToken",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "policyno": {
+      "standard_name": "policyno",
+      "category": "Policy Information",
+      "data_type": "string",
+      "description": "Enter policy number",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "emailid": {
+      "standard_name": "emailid",
+      "category": "Contact Information",
+      "data_type": "email",
+      "description": "Enter email ID",
+      "usage_frequency": 12,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "subject": {
+      "standard_name": "subject",
+      "category": "General",
+      "data_type": "string",
+      "description": "Enter subject",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "uploadfile": {
+      "standard_name": "uploadfile",
+      "category": "General",
+      "data_type": "file",
+      "description": "uploadFile",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "oiwaikin_request[entry_reason]": {
+      "standard_name": "oiwaikin_request[entry_reason]",
+      "category": "General",
+      "data_type": "text",
+      "description": "Enter your query here",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "complainttalicid": {
+      "standard_name": "complainttalicid",
+      "category": "General",
+      "data_type": "string",
+      "description": "Yes",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "iscomplaint": {
+      "standard_name": "iscomplaint",
+      "category": "General",
+      "data_type": "enum",
+      "description": "isComplaint",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "related_policy": {
+      "standard_name": "related_policy",
+      "category": "Policy Information",
+      "data_type": "string",
+      "description": "Enter policy no.",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "customer_req_date": {
+      "standard_name": "customer_req_date",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "DD/MM/YYYY",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "complaint-about": {
+      "standard_name": "complaint-about",
+      "category": "General",
+      "data_type": "string",
+      "description": "Enter complaint",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "givefeedcomplainform1firstcategory": {
+      "standard_name": "givefeedcomplainform1firstcategory",
+      "category": "Pet Information",
+      "data_type": "enum",
+      "description": "givefeedcomplainform1firstcategory",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "givefeedcomplainform1firstsubcategory": {
+      "standard_name": "givefeedcomplainform1firstsubcategory",
+      "category": "Pet Information",
+      "data_type": "enum",
+      "description": "givefeedcomplainform1firstsubcategory",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "complimentpolicyno": {
+      "standard_name": "complimentpolicyno",
+      "category": "Policy Information",
+      "data_type": "string",
+      "description": "Enter policy no.",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "complimentyesdob": {
+      "standard_name": "complimentyesdob",
+      "category": "General",
+      "data_type": "string",
+      "description": "dd/mm/yyyy",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "complainttype": {
+      "standard_name": "complainttype",
+      "category": "General",
+      "data_type": "string",
+      "description": "Enter compliments",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "kw": {
+      "standard_name": "kw",
+      "category": "General",
+      "data_type": "string",
+      "description": "kw",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "tabmenu": {
+      "standard_name": "tabmenu",
+      "category": "General",
+      "data_type": "enum",
+      "description": "サステナビリティ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "ask": {
+      "standard_name": "ask",
+      "category": "General",
+      "data_type": "string",
+      "description": "調べたいキーワードで検索",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "search-btn02": {
+      "standard_name": "search-btn02",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "search-btn": {
+      "standard_name": "search-btn",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "custom-event-id": {
+      "standard_name": "custom-event-id",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First name ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "subscribe-name": {
+      "standard_name": "subscribe-name",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First name ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "subscribe-lastname": {
+      "standard_name": "subscribe-lastname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Last name",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "subscribe-state": {
+      "standard_name": "subscribe-state",
+      "category": "Contact Information",
+      "data_type": "enum",
+      "description": "State ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "subscribe-email": {
+      "standard_name": "subscribe-email",
+      "category": "Contact Information",
+      "data_type": "email",
+      "description": "Email ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "optins[]": {
+      "standard_name": "optins[]",
+      "category": "Pet Information",
+      "data_type": "boolean",
+      "description": "Supporter updates Donors, volunteers, the general public and those interested in Guide Dogs news, stories and events.",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    },
+    "newsletter-back": {
+      "standard_name": "newsletter-back",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.1111111111111111
+    }
+  },
+  "category_mappings": {
+    "General": [
+      "_guidevaluemap",
+      "productinterest",
+      "dob",
+      "vehiclereg",
+      "submit",
+      "query",
+      "submit-km-search",
+      "privacy",
+      "guidecontainer-rootpanel-guidetextbox_356141857___widget",
+      "guidecontainer-rootpanel-guidetextbox_2141180514___widget",
+      "guidecontainer-rootpanel-guidetextbox___widget",
+      "company",
+      "numemployees",
+      "currentprovider",
+      "number",
+      "role",
+      "information",
+      "s",
+      "nri",
+      "toggle",
+      "alphaid",
+      "redirectiontoken",
+      "subject",
+      "uploadfile",
+      "oiwaikin_request[entry_reason]",
+      "complainttalicid",
+      "iscomplaint",
+      "complaint-about",
+      "complimentyesdob",
+      "complainttype",
+      "kw",
+      "tabmenu",
+      "ask",
+      "search-btn02",
+      "search-btn",
+      "newsletter-back"
+    ],
+    "Personal Information": [
+      "owner",
+      "firstname",
+      "lastname",
+      "aamicustomer",
+      "guidecontainer-rootpanel-guidedropdownlist___jqname",
+      "guidecontainer-rootpanel-guidedropdownlist_1870588796___jqname",
+      "name",
+      "guidecontainer-rootpanel-panel_191182403-panel_995645457-guideradiobutton___jqname",
+      "guidecontainer-rootpanel-panel_191182403-panel-guidedatepicker___jqname",
+      "guidecontainer-rootpanel-panel_623663662-guidedropdownlist___jqname",
+      "guidecontainer-rootpanel-submit___jqname",
+      "guidecontainer-rootpanel-guideradiobutton___jqname",
+      "guidecontainer-rootpanel-guideradiobutton_883659352___jqname",
+      "guidecontainer-rootpanel-guideradiobutton_1757412498___jqname",
+      "guidecontainer-rootpanel-guideradiobutton_192259480___jqname",
+      "fname",
+      "lname",
+      "guidecontainer-rootpanel-guidetextbox_1605789194___jqname",
+      "needformname",
+      "fullname",
+      "customer_req_date",
+      "custom-event-id",
+      "subscribe-name",
+      "subscribe-lastname"
+    ],
+    "Contact Information": [
+      "email",
+      "phone",
+      "address",
+      "state",
+      "city",
+      "zip",
+      "email id",
+      "needformmobile",
+      "consentttecountrymob",
+      "consentttecountry",
+      "mobileno",
+      "emailid",
+      "subscribe-state",
+      "subscribe-email"
+    ],
+    "Claims Information": [
+      "isclaimrelated",
+      "claimnumber",
+      "disclaimerform"
+    ],
+    "Policy Information": [
+      "policynumber",
+      "existingplan",
+      "plantype",
+      "ticpremiumconsent",
+      "policyno",
+      "related_policy",
+      "complimentpolicyno"
+    ],
+    "Pet Information": [
+      "message",
+      "givefeedcomplainform1firstcategory",
+      "givefeedcomplainform1firstsubcategory",
+      "optins[]"
+    ]
+  },
+  "cross_insurer_fields": [
+    {
+      "field_name": "_guidevaluemap",
+      "insurers": [
+        "AAMI",
+        "Medibank"
+      ],
+      "usage_count": 15,
+      "category": "General"
+    },
+    {
+      "field_name": "email",
+      "insurers": [
+        "AAMI",
+        "Medibank",
+        "Nib"
+      ],
+      "usage_count": 15,
+      "category": "Contact Information"
+    },
+    {
+      "field_name": "query",
+      "insurers": [
+        "AAMI",
+        "Tataaia",
+        "Hollard"
+      ],
+      "usage_count": 15,
+      "category": "General"
+    },
+    {
+      "field_name": "dob",
+      "insurers": [
+        "AAMI",
+        "Tataaia"
+      ],
+      "usage_count": 12,
+      "category": "General"
+    },
+    {
+      "field_name": "address",
+      "insurers": [
+        "AAMI",
+        "Medibank"
+      ],
+      "usage_count": 12,
+      "category": "Contact Information"
+    },
+    {
+      "field_name": "state",
+      "insurers": [
+        "AAMI",
+        "Medibank"
+      ],
+      "usage_count": 12,
+      "category": "Contact Information"
+    },
+    {
+      "field_name": "name",
+      "insurers": [
+        "AAMI",
+        "Nib",
+        "Tataaia"
+      ],
+      "usage_count": 12,
+      "category": "Personal Information"
+    },
+    {
+      "field_name": "s",
+      "insurers": [
+        "PetPlan",
+        "Guide Dogs"
+      ],
+      "usage_count": 12,
+      "category": "General"
+    },
+    {
+      "field_name": "guidecontainer-rootpanel-submit___jqname",
+      "insurers": [
+        "AAMI",
+        "Medibank"
+      ],
+      "usage_count": 9,
+      "category": "Personal Information"
+    }
+  ]
+}

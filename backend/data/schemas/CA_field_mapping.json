@@ -1,0 +1,223 @@
+{
+  "region": "CA",
+  "generated_at": "2025-09-14T11:13:05.735864",
+  "field_mappings": {
+    "langue_p": {
+      "standard_name": "langue_p",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Français",
+      "usage_frequency": 60,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "province_p": {
+      "standard_name": "province_p",
+      "category": "Contact Information",
+      "data_type": "enum",
+      "description": "Choose your province or state",
+      "usage_frequency": 60,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "langue_m": {
+      "standard_name": "langue_m",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Français",
+      "usage_frequency": 60,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "province_m": {
+      "standard_name": "province_m",
+      "category": "Contact Information",
+      "data_type": "enum",
+      "description": "Choose your province or state",
+      "usage_frequency": 60,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "mw_re": {
+      "standard_name": "mw_re",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search bar",
+      "usage_frequency": 96,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "btn-rechercher": {
+      "standard_name": "btn-rechercher",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search bar",
+      "usage_frequency": 60,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "fermer-recherche": {
+      "standard_name": "fermer-recherche",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search bar",
+      "usage_frequency": 60,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "autre-site": {
+      "standard_name": "autre-site",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Unknown Field",
+      "usage_frequency": 60,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "mw_mr": {
+      "standard_name": "mw_mr",
+      "category": "General",
+      "data_type": "enum",
+      "description": "on",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "ses-bouton": {
+      "standard_name": "ses-bouton",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search for",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "lang": {
+      "standard_name": "lang",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Français",
+      "usage_frequency": 66,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "province": {
+      "standard_name": "province",
+      "category": "Contact Information",
+      "data_type": "enum",
+      "description": "Choose your province or state",
+      "usage_frequency": 66,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "autresiteselect": {
+      "standard_name": "autresiteselect",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Unknown Field",
+      "usage_frequency": 33,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "cmp-search-field-btn-back": {
+      "standard_name": "cmp-search-field-btn-back",
+      "category": "General",
+      "data_type": "string",
+      "description": "Close search bar",
+      "usage_frequency": 33,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "cmp-search-field-btn-close": {
+      "standard_name": "cmp-search-field-btn-close",
+      "category": "General",
+      "data_type": "string",
+      "description": "Clear search bar",
+      "usage_frequency": 33,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "cmp-search-field-btn-search": {
+      "standard_name": "cmp-search-field-btn-search",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search",
+      "usage_frequency": 33,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "lang_modal": {
+      "standard_name": "lang_modal",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Français",
+      "usage_frequency": 39,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "province_modal": {
+      "standard_name": "province_modal",
+      "category": "Contact Information",
+      "data_type": "enum",
+      "description": "Choose your province or state",
+      "usage_frequency": 39,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "codepostal": {
+      "standard_name": "codepostal",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Postal Code",
+      "usage_frequency": 48,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "btn-trouver-cp": {
+      "standard_name": "btn-trouver-cp",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Postal Code",
+      "usage_frequency": 48,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    },
+    "question": {
+      "standard_name": "question",
+      "category": "General",
+      "data_type": "string",
+      "description": "Ask your question",
+      "usage_frequency": 36,
+      "insurers_count": 1,
+      "popularity_score": 0.5
+    }
+  },
+  "category_mappings": {
+    "General": [
+      "langue_p",
+      "langue_m",
+      "mw_re",
+      "btn-rechercher",
+      "fermer-recherche",
+      "autre-site",
+      "mw_mr",
+      "ses-bouton",
+      "lang",
+      "autresiteselect",
+      "cmp-search-field-btn-back",
+      "cmp-search-field-btn-close",
+      "cmp-search-field-btn-search",
+      "lang_modal",
+      "question"
+    ],
+    "Contact Information": [
+      "province_p",
+      "province_m",
+      "province",
+      "province_modal",
+      "codepostal",
+      "btn-trouver-cp"
+    ]
+  },
+  "cross_insurer_fields": []
+}

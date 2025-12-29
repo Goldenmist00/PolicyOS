@@ -1,0 +1,5176 @@
+{
+  "schema_metadata": {
+    "region": "EU",
+    "generated_at": "2025-09-14T11:13:05.739560",
+    "total_records": 840,
+    "schema_version": "2.0",
+    "data_source": "EU_complete_data.csv"
+  },
+  "insurers": {
+    "Animal Friends": {
+      "insurer_info": {
+        "name": "Animal Friends",
+        "region": "EU",
+        "forms_count": 20,
+        "fields_count": 222,
+        "form_types": [
+          "General Form",
+          "Claim Form"
+        ],
+        "categories_covered": [
+          "Claims Information",
+          "Personal Information",
+          "Pet Information",
+          "Contact Information",
+          "General"
+        ]
+      },
+      "forms": {
+        "EU_Animal Friends_form_1": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_1",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_1.json",
+            "last_updated": "2025-09-14T00:35:14.398320",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_2": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_2",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_2.json",
+            "last_updated": "2025-09-14T00:35:18.827287",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_3": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_3",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_3.json",
+            "last_updated": "2025-09-14T00:35:21.059062",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_4": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_4",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_4.json",
+            "last_updated": "2025-09-14T00:35:26.391491",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_5": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_5",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_5.json",
+            "last_updated": "2025-09-14T00:35:33.236394",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_6": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_6",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_6.json",
+            "last_updated": "2025-09-14T00:35:33.239289",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_7": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_7",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_7.json",
+            "last_updated": "2025-09-14T00:35:41.117596",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_8": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_8",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_8.json",
+            "last_updated": "2025-09-14T00:35:53.581931",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_9": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_9",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_9.json",
+            "last_updated": "2025-09-14T00:35:58.824367",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_10": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_10",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_10.json",
+            "last_updated": "2025-09-14T00:36:13.737989",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_11": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_11",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_11.json",
+            "last_updated": "2025-09-14T00:36:13.746406",
+            "fields_count": 36
+          },
+          "fields": {
+            "__formguid": {
+              "field_name": "__formguid",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormGuid"
+            },
+            "__formsubmissionid": {
+              "field_name": "__formsubmissionid",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormSubmissionId"
+            },
+            "__requestverificationtoken": {
+              "field_name": "__requestverificationtoken",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__RequestVerificationToken"
+            },
+            "__field_5014": {
+              "field_name": "__field_5014",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__field_5014"
+            },
+            "__field_5015": {
+              "field_name": "__field_5015",
+              "description": "UK charity address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5015"
+            },
+            "__field_5016": {
+              "field_name": "__field_5016",
+              "description": "UK charity registered number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_5016"
+            },
+            "__field_5017": {
+              "field_name": "__field_5017",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5017"
+            },
+            "__field_5018": {
+              "field_name": "__field_5018",
+              "description": "Contact name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__field_5018"
+            },
+            "__field_5019": {
+              "field_name": "__field_5019",
+              "description": "Email address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5019"
+            },
+            "__field_5020": {
+              "field_name": "__field_5020",
+              "description": "Amount of funding requested",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_5020"
+            },
+            "__field_5022": {
+              "field_name": "__field_5022",
+              "description": "Please tell us the reason funding is required",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_5022"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "submit"
+            }
+          }
+        },
+        "EU_Animal Friends_form_12": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_12",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_12.json",
+            "last_updated": "2025-09-14T00:36:15.950981",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_13": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_13",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_13.json",
+            "last_updated": "2025-09-14T00:36:15.958681",
+            "fields_count": 36
+          },
+          "fields": {
+            "__formguid": {
+              "field_name": "__formguid",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormGuid"
+            },
+            "__formsubmissionid": {
+              "field_name": "__formsubmissionid",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormSubmissionId"
+            },
+            "__requestverificationtoken": {
+              "field_name": "__requestverificationtoken",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__RequestVerificationToken"
+            },
+            "__field_5014": {
+              "field_name": "__field_5014",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__field_5014"
+            },
+            "__field_5015": {
+              "field_name": "__field_5015",
+              "description": "UK charity address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5015"
+            },
+            "__field_5016": {
+              "field_name": "__field_5016",
+              "description": "UK charity registered number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_5016"
+            },
+            "__field_5017": {
+              "field_name": "__field_5017",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5017"
+            },
+            "__field_5018": {
+              "field_name": "__field_5018",
+              "description": "Contact name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__field_5018"
+            },
+            "__field_5019": {
+              "field_name": "__field_5019",
+              "description": "Email address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5019"
+            },
+            "__field_5020": {
+              "field_name": "__field_5020",
+              "description": "Amount of funding requested",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_5020"
+            },
+            "__field_5022": {
+              "field_name": "__field_5022",
+              "description": "Please tell us the reason funding is required",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_5022"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Name of charity",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "submit"
+            }
+          }
+        },
+        "EU_Animal Friends_form_14": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_14",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_14.json",
+            "last_updated": "2025-09-14T00:36:23.630662",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_15": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_15",
+            "form_type": "Claim Form",
+            "source_file": "EU_Animal Friends_form_15.json",
+            "last_updated": "2025-09-14T00:36:23.635289",
+            "fields_count": 3
+          },
+          "fields": {
+            "enqe": {
+              "field_name": "enqe",
+              "description": "enqe",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "enqe"
+            }
+          }
+        },
+        "EU_Animal Friends_form_16": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_16",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_16.json",
+            "last_updated": "2025-09-14T00:36:23.644827",
+            "fields_count": 33
+          },
+          "fields": {
+            "__formguid": {
+              "field_name": "__formguid",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormGuid"
+            },
+            "__formsubmissionid": {
+              "field_name": "__formsubmissionid",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormSubmissionId"
+            },
+            "__requestverificationtoken": {
+              "field_name": "__requestverificationtoken",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__RequestVerificationToken"
+            },
+            "__field_5002": {
+              "field_name": "__field_5002",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__field_5002"
+            },
+            "__field_5003": {
+              "field_name": "__field_5003",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5003"
+            },
+            "__field_5004": {
+              "field_name": "__field_5004",
+              "description": "Pet's name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__field_5004"
+            },
+            "__field_5005": {
+              "field_name": "__field_5005",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5005"
+            },
+            "__field_5006": {
+              "field_name": "__field_5006",
+              "description": "Policy number or postcode",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_5006"
+            },
+            "__field_5007": {
+              "field_name": "__field_5007",
+              "description": "Email subject",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_5007"
+            },
+            "__field_5009": {
+              "field_name": "__field_5009",
+              "description": "Your message",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_5009"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "submit"
+            }
+          }
+        },
+        "EU_Animal Friends_form_17": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_17",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_17.json",
+            "last_updated": "2025-09-14T00:36:23.651643",
+            "fields_count": 33
+          },
+          "fields": {
+            "__formguid": {
+              "field_name": "__formguid",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormGuid"
+            },
+            "__formsubmissionid": {
+              "field_name": "__formsubmissionid",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormSubmissionId"
+            },
+            "__requestverificationtoken": {
+              "field_name": "__requestverificationtoken",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__RequestVerificationToken"
+            },
+            "__field_6191": {
+              "field_name": "__field_6191",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__field_6191"
+            },
+            "__field_6192": {
+              "field_name": "__field_6192",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_6192"
+            },
+            "__field_6193": {
+              "field_name": "__field_6193",
+              "description": "Pet's name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__field_6193"
+            },
+            "__field_6194": {
+              "field_name": "__field_6194",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_6194"
+            },
+            "__field_6195": {
+              "field_name": "__field_6195",
+              "description": "Policy number or postcode",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_6195"
+            },
+            "__field_6196": {
+              "field_name": "__field_6196",
+              "description": "Email subject",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_6196"
+            },
+            "__field_6198": {
+              "field_name": "__field_6198",
+              "description": "Your message",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_6198"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "submit"
+            }
+          }
+        },
+        "EU_Animal Friends_form_18": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_18",
+            "form_type": "General Form",
+            "source_file": "EU_Animal Friends_form_18.json",
+            "last_updated": "2025-09-14T00:36:23.658243",
+            "fields_count": 33
+          },
+          "fields": {
+            "__formguid": {
+              "field_name": "__formguid",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormGuid"
+            },
+            "__formsubmissionid": {
+              "field_name": "__formsubmissionid",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__FormSubmissionId"
+            },
+            "__requestverificationtoken": {
+              "field_name": "__requestverificationtoken",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__RequestVerificationToken"
+            },
+            "__field_6179": {
+              "field_name": "__field_6179",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "__field_6179"
+            },
+            "__field_6180": {
+              "field_name": "__field_6180",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_6180"
+            },
+            "__field_6181": {
+              "field_name": "__field_6181",
+              "description": "Pet's name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__field_6181"
+            },
+            "__field_6182": {
+              "field_name": "__field_6182",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_6182"
+            },
+            "__field_6183": {
+              "field_name": "__field_6183",
+              "description": "Policy number or postcode",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_6183"
+            },
+            "__field_6184": {
+              "field_name": "__field_6184",
+              "description": "Email subject",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "__field_6184"
+            },
+            "__field_6186": {
+              "field_name": "__field_6186",
+              "description": "Your message",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "__field_6186"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Full name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "submit"
+            }
+          }
+        },
+        "EU_Animal Friends_form_19": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_19",
+            "form_type": "Claim Form",
+            "source_file": "EU_Animal Friends_form_19.json",
+            "last_updated": "2025-09-14T00:36:30.147019",
+            "fields_count": 3
+          },
+          "fields": {
+            "search": {
+              "field_name": "search",
+              "description": "Search text",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "search"
+            }
+          }
+        },
+        "EU_Animal Friends_form_20": {
+          "form_metadata": {
+            "form_name": "EU_Animal Friends_form_20",
+            "form_type": "Claim Form",
+            "source_file": "EU_Animal Friends_form_20.json",
+            "last_updated": "2025-09-14T00:36:30.184838",
+            "fields_count": 9
+          },
+          "fields": {
+            "producttype": {
+              "field_name": "producttype",
+              "description": "productType",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "productType"
+            },
+            "claimpurpose": {
+              "field_name": "claimpurpose",
+              "description": "claimPurpose",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Claims Information",
+              "original_field_name": "claimPurpose"
+            },
+            "otherselection": {
+              "field_name": "otherselection",
+              "description": "I'd like to claim for something else",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "otherSelection"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 28,
+          "Personal Information": 22,
+          "Pet Information": 8,
+          "Contact Information": 15,
+          "Claims Information": 1
+        },
+        "data_type_distribution": {
+          "string": 65,
+          "text": 5,
+          "enum": 4
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "Confused": {
+      "insurer_info": {
+        "name": "Confused",
+        "region": "EU",
+        "forms_count": 5,
+        "fields_count": 129,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "Contact Information",
+          "Pet Information",
+          "General"
+        ]
+      },
+      "forms": {
+        "EU_Confused_form_21": {
+          "form_metadata": {
+            "form_name": "EU_Confused_form_21",
+            "form_type": "General Form",
+            "source_file": "EU_Confused_form_21.json",
+            "last_updated": "2025-09-14T00:37:30.005428",
+            "fields_count": 51
+          },
+          "fields": {
+            "subject_select": {
+              "field_name": "subject_select",
+              "description": "Select the subject of your query",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "subject_select"
+            },
+            "issues_select": {
+              "field_name": "issues_select",
+              "description": "What do you need help with?",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "issues_select"
+            },
+            "cfq0-continue": {
+              "field_name": "cfq0-continue",
+              "description": "Select the subject of your query",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cfq0-continue"
+            },
+            "q0": {
+              "field_name": "q0",
+              "description": "Yes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "q0"
+            },
+            "email address": {
+              "field_name": "email address",
+              "description": "Email address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email address"
+            },
+            "first name": {
+              "field_name": "first name",
+              "description": "First name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first name"
+            },
+            "last name": {
+              "field_name": "last name",
+              "description": "Last name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "last name"
+            },
+            "day": {
+              "field_name": "day",
+              "description": "Day",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "day"
+            },
+            "month": {
+              "field_name": "month",
+              "description": "Month",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "month"
+            },
+            "year": {
+              "field_name": "year",
+              "description": "Year",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "year"
+            },
+            "postcode": {
+              "field_name": "postcode",
+              "description": "postcode",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "postcode"
+            },
+            "phone_consent": {
+              "field_name": "phone_consent",
+              "description": "Yes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone_consent"
+            },
+            "phone number": {
+              "field_name": "phone number",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone number"
+            },
+            "insurance_bought": {
+              "field_name": "insurance_bought",
+              "description": "Yes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "insurance_bought"
+            },
+            "message_subject": {
+              "field_name": "message_subject",
+              "description": "Subject",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "message_subject"
+            },
+            "message_content": {
+              "field_name": "message_content",
+              "description": "Message",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "message_content"
+            },
+            "but": {
+              "field_name": "but",
+              "description": "Email address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "but"
+            }
+          }
+        },
+        "EU_Confused_form_22": {
+          "form_metadata": {
+            "form_name": "EU_Confused_form_22",
+            "form_type": "General Form",
+            "source_file": "EU_Confused_form_22.json",
+            "last_updated": "2025-09-14T00:37:30.009559",
+            "fields_count": 3
+          },
+          "fields": {
+            "mod-ai-search--input__79787ff195bf4428998d6f2666670b83": {
+              "field_name": "mod-ai-search--input__79787ff195bf4428998d6f2666670b83",
+              "description": "Ask us about anything",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "mod-ai-search--input__79787ff195bf4428998d6f2666670b83"
+            }
+          }
+        },
+        "EU_Confused_form_23": {
+          "form_metadata": {
+            "form_name": "EU_Confused_form_23",
+            "form_type": "General Form",
+            "source_file": "EU_Confused_form_23.json",
+            "last_updated": "2025-09-14T00:37:38.843350",
+            "fields_count": 21
+          },
+          "fields": {
+            "showexternalproviders": {
+              "field_name": "showexternalproviders",
+              "description": "Not got an account? Create an account",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "ShowExternalProviders"
+            },
+            "email.emailaddress": {
+              "field_name": "email.emailaddress",
+              "description": "Email address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "Email.EmailAddress"
+            },
+            "password": {
+              "field_name": "password",
+              "description": "Password",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "Password"
+            },
+            "submitbtn": {
+              "field_name": "submitbtn",
+              "description": "submitBtn",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submitBtn"
+            },
+            "continuebtn": {
+              "field_name": "continuebtn",
+              "description": "continueBtn",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "continueBtn"
+            },
+            "rememberlogin": {
+              "field_name": "rememberlogin",
+              "description": "Keep me signed in. This saves you having to sign in every time you visit. Don't tick if you're using a shared or public device.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "RememberLogin"
+            },
+            "__requestverificationtoken": {
+              "field_name": "__requestverificationtoken",
+              "description": "Not got an account? Create an account",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "__RequestVerificationToken"
+            }
+          }
+        },
+        "EU_Confused_form_24": {
+          "form_metadata": {
+            "form_name": "EU_Confused_form_24",
+            "form_type": "General Form",
+            "source_file": "EU_Confused_form_24.json",
+            "last_updated": "2025-09-14T00:37:45.632234",
+            "fields_count": 51
+          },
+          "fields": {
+            "subject_select": {
+              "field_name": "subject_select",
+              "description": "Select the subject of your query",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "subject_select"
+            },
+            "issues_select": {
+              "field_name": "issues_select",
+              "description": "What do you need help with?",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "issues_select"
+            },
+            "cfq0-continue": {
+              "field_name": "cfq0-continue",
+              "description": "Select the subject of your query",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cfq0-continue"
+            },
+            "q0": {
+              "field_name": "q0",
+              "description": "Yes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "q0"
+            },
+            "email address": {
+              "field_name": "email address",
+              "description": "Email address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email address"
+            },
+            "first name": {
+              "field_name": "first name",
+              "description": "First name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "first name"
+            },
+            "last name": {
+              "field_name": "last name",
+              "description": "Last name",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "last name"
+            },
+            "day": {
+              "field_name": "day",
+              "description": "Day",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "day"
+            },
+            "month": {
+              "field_name": "month",
+              "description": "Month",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "month"
+            },
+            "year": {
+              "field_name": "year",
+              "description": "Year",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "year"
+            },
+            "postcode": {
+              "field_name": "postcode",
+              "description": "postcode",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "postcode"
+            },
+            "phone_consent": {
+              "field_name": "phone_consent",
+              "description": "Yes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone_consent"
+            },
+            "phone number": {
+              "field_name": "phone number",
+              "description": "Phone number",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phone number"
+            },
+            "insurance_bought": {
+              "field_name": "insurance_bought",
+              "description": "Yes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "insurance_bought"
+            },
+            "message_subject": {
+              "field_name": "message_subject",
+              "description": "Subject",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "message_subject"
+            },
+            "message_content": {
+              "field_name": "message_content",
+              "description": "Message",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Pet Information",
+              "original_field_name": "message_content"
+            },
+            "but": {
+              "field_name": "but",
+              "description": "Email address",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "but"
+            }
+          }
+        },
+        "EU_Confused_form_25": {
+          "form_metadata": {
+            "form_name": "EU_Confused_form_25",
+            "form_type": "General Form",
+            "source_file": "EU_Confused_form_25.json",
+            "last_updated": "2025-09-14T00:37:45.640685",
+            "fields_count": 3
+          },
+          "fields": {
+            "mod-ai-search--input__79787ff195bf4428998d6f2666670b83": {
+              "field_name": "mod-ai-search--input__79787ff195bf4428998d6f2666670b83",
+              "description": "Ask us about anything",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "mod-ai-search--input__79787ff195bf4428998d6f2666670b83"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 25,
+          "Contact Information": 9,
+          "Personal Information": 4,
+          "Pet Information": 5
+        },
+        "data_type_distribution": {
+          "enum": 10,
+          "string": 28,
+          "text": 4,
+          "boolean": 1
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "Agria": {
+      "insurer_info": {
+        "name": "Agria",
+        "region": "EU",
+        "forms_count": 37,
+        "fields_count": 441,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "General"
+        ]
+      },
+      "forms": {
+        "EU_Agria_form_26": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_26",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_26.json",
+            "last_updated": "2025-09-14T00:38:17.586194",
+            "fields_count": 12
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonnecessary": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonnecessary",
+              "description": "Notwendig",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonNecessary"
+            },
+            "cybotcookiebotdialogbodylevelbuttonpreferences": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonpreferences",
+              "description": "Präferenzen",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonPreferences"
+            },
+            "cybotcookiebotdialogbodylevelbuttonstatistics": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonstatistics",
+              "description": "Statistiken",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonStatistics"
+            },
+            "cybotcookiebotdialogbodylevelbuttonmarketing": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonmarketing",
+              "description": "Marketing",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonMarketing"
+            }
+          }
+        },
+        "EU_Agria_form_27": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_27",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_27.json",
+            "last_updated": "2025-09-14T00:38:17.589796",
+            "fields_count": 3
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonnecessaryinline": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonnecessaryinline",
+              "description": "Unknown Field",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonNecessaryInline"
+            }
+          }
+        },
+        "EU_Agria_form_28": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_28",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_28.json",
+            "last_updated": "2025-09-14T00:38:17.592168",
+            "fields_count": 3
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonpreferencesinline": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonpreferencesinline",
+              "description": "Unknown Field",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonPreferencesInline"
+            }
+          }
+        },
+        "EU_Agria_form_29": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_29",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_29.json",
+            "last_updated": "2025-09-14T00:38:17.595057",
+            "fields_count": 3
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonstatisticsinline": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonstatisticsinline",
+              "description": "Unknown Field",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonStatisticsInline"
+            }
+          }
+        },
+        "EU_Agria_form_30": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_30",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_30.json",
+            "last_updated": "2025-09-14T00:38:17.597717",
+            "fields_count": 3
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonmarketinginline": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonmarketinginline",
+              "description": "Unknown Field",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonMarketingInline"
+            }
+          }
+        },
+        "EU_Agria_form_31": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_31",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_31.json",
+            "last_updated": "2025-09-14T00:38:21.248206",
+            "fields_count": 12
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonnecessary": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonnecessary",
+              "description": "Notwendig",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonNecessary"
+            },
+            "cybotcookiebotdialogbodylevelbuttonpreferences": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonpreferences",
+              "description": "Präferenzen",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonPreferences"
+            },
+            "cybotcookiebotdialogbodylevelbuttonstatistics": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonstatistics",
+              "description": "Statistiken",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonStatistics"
+            },
+            "cybotcookiebotdialogbodylevelbuttonmarketing": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonmarketing",
+              "description": "Marketing",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonMarketing"
+            }
+          }
+        },
+        "EU_Agria_form_32": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_32",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_32.json",
+            "last_updated": "2025-09-14T00:38:21.251327",
+            "fields_count": 3
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonnecessaryinline": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonnecessaryinline",
+              "description": "Unknown Field",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonNecessaryInline"
+            }
+          }
+        },
+        "EU_Agria_form_33": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_33",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_33.json",
+            "last_updated": "2025-09-14T00:38:21.252873",
+            "fields_count": 3
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonpreferencesinline": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonpreferencesinline",
+              "description": "Unknown Field",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonPreferencesInline"
+            }
+          }
+        },
+        "EU_Agria_form_34": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_34",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_34.json",
+            "last_updated": "2025-09-14T00:38:21.255459",
+            "fields_count": 3
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonstatisticsinline": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonstatisticsinline",
+              "description": "Unknown Field",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonStatisticsInline"
+            }
+          }
+        },
+        "EU_Agria_form_35": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_35",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_35.json",
+            "last_updated": "2025-09-14T00:38:21.258319",
+            "fields_count": 3
+          },
+          "fields": {
+            "cybotcookiebotdialogbodylevelbuttonmarketinginline": {
+              "field_name": "cybotcookiebotdialogbodylevelbuttonmarketinginline",
+              "description": "Unknown Field",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "CybotCookiebotDialogBodyLevelButtonMarketingInline"
+            }
+          }
+        },
+        "EU_Agria_form_36": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_36",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_36.json",
+            "last_updated": "2025-09-14T00:38:27.236414",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_37": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_37",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_37.json",
+            "last_updated": "2025-09-14T00:38:31.183834",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_38": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_38",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_38.json",
+            "last_updated": "2025-09-14T00:38:36.092940",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_39": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_39",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_39.json",
+            "last_updated": "2025-09-14T00:38:41.072014",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_40": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_40",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_40.json",
+            "last_updated": "2025-09-14T00:38:46.091933",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_41": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_41",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_41.json",
+            "last_updated": "2025-09-14T00:38:51.485014",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_42": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_42",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_42.json",
+            "last_updated": "2025-09-14T00:38:57.320488",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_43": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_43",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_43.json",
+            "last_updated": "2025-09-14T00:39:02.016699",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_44": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_44",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_44.json",
+            "last_updated": "2025-09-14T00:39:09.203109",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_45": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_45",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_45.json",
+            "last_updated": "2025-09-14T00:39:14.200377",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_46": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_46",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_46.json",
+            "last_updated": "2025-09-14T00:39:20.585696",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_47": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_47",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_47.json",
+            "last_updated": "2025-09-14T00:39:26.156261",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_48": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_48",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_48.json",
+            "last_updated": "2025-09-14T00:39:32.203652",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_49": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_49",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_49.json",
+            "last_updated": "2025-09-14T00:39:36.444652",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_50": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_50",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_50.json",
+            "last_updated": "2025-09-14T00:39:41.346794",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_51": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_51",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_51.json",
+            "last_updated": "2025-09-14T00:39:46.226842",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_52": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_52",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_52.json",
+            "last_updated": "2025-09-14T00:39:51.038113",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_53": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_53",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_53.json",
+            "last_updated": "2025-09-14T00:39:55.979263",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_54": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_54",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_54.json",
+            "last_updated": "2025-09-14T00:40:01.879144",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_55": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_55",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_55.json",
+            "last_updated": "2025-09-14T00:40:06.494610",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_56": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_56",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_56.json",
+            "last_updated": "2025-09-14T00:40:11.587006",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_57": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_57",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_57.json",
+            "last_updated": "2025-09-14T00:40:16.694815",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_58": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_58",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_58.json",
+            "last_updated": "2025-09-14T00:40:21.695147",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_59": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_59",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_59.json",
+            "last_updated": "2025-09-14T00:40:26.808232",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_60": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_60",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_60.json",
+            "last_updated": "2025-09-14T00:40:32.743130",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_61": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_61",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_61.json",
+            "last_updated": "2025-09-14T00:40:36.681169",
+            "fields_count": 15
+          },
+          "fields": {
+            "user": {
+              "field_name": "user",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "user"
+            },
+            "pass": {
+              "field_name": "pass",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pass"
+            },
+            "submit": {
+              "field_name": "submit",
+              "description": "Stay logged in",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "submit"
+            },
+            "permalogin": {
+              "field_name": "permalogin",
+              "description": "Stay logged in",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "permalogin"
+            },
+            "pid": {
+              "field_name": "pid",
+              "description": "pid",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "pid"
+            }
+          }
+        },
+        "EU_Agria_form_64": {
+          "form_metadata": {
+            "form_name": "EU_Agria_form_64",
+            "form_type": "General Form",
+            "source_file": "EU_Agria_form_64.json",
+            "last_updated": "2025-09-14T00:41:31.504984",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "Sök",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 147
+        },
+        "data_type_distribution": {
+          "boolean": 42,
+          "string": 105
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "Allianz": {
+      "insurer_info": {
+        "name": "Allianz",
+        "region": "EU",
+        "forms_count": 3,
+        "fields_count": 33,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "EU_Allianz_form_62": {
+          "form_metadata": {
+            "form_name": "EU_Allianz_form_62",
+            "form_type": "General Form",
+            "source_file": "EU_Allianz_form_62.json",
+            "last_updated": "2025-09-14T00:40:50.608001",
+            "fields_count": 3
+          },
+          "fields": {
+            "q": {
+              "field_name": "q",
+              "description": "Suchbegriff eingeben",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "q"
+            }
+          }
+        },
+        "EU_Allianz_form_63": {
+          "form_metadata": {
+            "form_name": "EU_Allianz_form_63",
+            "form_type": "General Form",
+            "source_file": "EU_Allianz_form_63.json",
+            "last_updated": "2025-09-14T00:40:50.614274",
+            "fields_count": 3
+          },
+          "fields": {
+            "q": {
+              "field_name": "q",
+              "description": "Suchbegriff eingeben",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "q"
+            }
+          }
+        },
+        "EU_Allianz_form_68": {
+          "form_metadata": {
+            "form_name": "EU_Allianz_form_68",
+            "form_type": "General Form",
+            "source_file": "EU_Allianz_form_68.json",
+            "last_updated": "2025-09-14T00:43:29.410930",
+            "fields_count": 27
+          },
+          "fields": {
+            "nombre": {
+              "field_name": "nombre",
+              "description": "Nombre",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nombre"
+            },
+            "telefono": {
+              "field_name": "telefono",
+              "description": "Teléfono",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "telefono"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "call_date": {
+              "field_name": "call_date",
+              "description": "call_date",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "call_date"
+            },
+            "seguro_interes": {
+              "field_name": "seguro_interes",
+              "description": "seguro_interes",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "seguro_interes"
+            },
+            "no-client": {
+              "field_name": "no-client",
+              "description": "no-client",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "no-client"
+            },
+            "client": {
+              "field_name": "client",
+              "description": "client",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "client"
+            },
+            "dni": {
+              "field_name": "dni",
+              "description": "DNI",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "DNI"
+            },
+            "accept-marketing-new": {
+              "field_name": "accept-marketing-new",
+              "description": "Quiero recibir comunicaciones personalizadas de Allianz adaptadas a mi perfil e intereses.",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "accept-marketing-new"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 8,
+          "Personal Information": 1,
+          "Contact Information": 2
+        },
+        "data_type_distribution": {
+          "string": 6,
+          "phone": 1,
+          "email": 1,
+          "enum": 2,
+          "boolean": 1
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "If": {
+      "insurer_info": {
+        "name": "If",
+        "region": "EU",
+        "forms_count": 2,
+        "fields_count": 9,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "General"
+        ]
+      },
+      "forms": {
+        "EU_If_form_65": {
+          "form_metadata": {
+            "form_name": "EU_If_form_65",
+            "form_type": "General Form",
+            "source_file": "EU_If_form_65.json",
+            "last_updated": "2025-09-14T00:41:48.040560",
+            "fields_count": 3
+          },
+          "fields": {
+            "q": {
+              "field_name": "q",
+              "description": "Sök på if.se",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "q"
+            }
+          }
+        },
+        "EU_If_form_66": {
+          "form_metadata": {
+            "form_name": "EU_If_form_66",
+            "form_type": "General Form",
+            "source_file": "EU_If_form_66.json",
+            "last_updated": "2025-09-14T00:41:48.052394",
+            "fields_count": 6
+          },
+          "fields": {
+            "q": {
+              "field_name": "q",
+              "description": "Sök på if.se",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "q"
+            },
+            "header-close-search-button": {
+              "field_name": "header-close-search-button",
+              "description": "Sök på if.se",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "header-close-search-button"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 3
+        },
+        "data_type_distribution": {
+          "string": 3
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "AGILA": {
+      "insurer_info": {
+        "name": "AGILA",
+        "region": "EU",
+        "forms_count": 1,
+        "fields_count": 6,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "Contact Information",
+          "General"
+        ]
+      },
+      "forms": {
+        "EU_AGILA_form_67": {
+          "form_metadata": {
+            "form_name": "EU_AGILA_form_67",
+            "form_type": "General Form",
+            "source_file": "EU_AGILA_form_67.json",
+            "last_updated": "2025-09-14T00:43:14.059444",
+            "fields_count": 6
+          },
+          "fields": {
+            "email": {
+              "field_name": "email",
+              "description": "E-Mail-Adresse",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "utm_id": {
+              "field_name": "utm_id",
+              "description": "E-Mail",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "utm_id"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "Contact Information": 1,
+          "General": 1
+        },
+        "data_type_distribution": {
+          "string": 2
+        },
+        "most_common_category": "Contact Information",
+        "most_common_data_type": "string"
+      }
+    }
+  },
+  "field_definitions": {
+    "search": {
+      "field_name": "search",
+      "common_description": "Search text",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 39,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__formguid": {
+      "field_name": "__formguid",
+      "common_description": "Name of charity",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 15,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        }
+      ],
+      "popularity_score": 0.16666666666666666
+    },
+    "__formsubmissionid": {
+      "field_name": "__formsubmissionid",
+      "common_description": "Name of charity",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 15,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        }
+      ],
+      "popularity_score": 0.16666666666666666
+    },
+    "__requestverificationtoken": {
+      "field_name": "__requestverificationtoken",
+      "common_description": "Name of charity",
+      "common_data_type": "string",
+      "category": "Pet Information",
+      "usage_count": 18,
+      "insurers_using": [
+        "Animal Friends",
+        "Confused"
+      ],
+      "variations": [
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Not got an account? Create an account",
+          "insurer": "Confused",
+          "form": "EU_Confused_form_23"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Not got an account? Create an account",
+          "insurer": "Confused",
+          "form": "EU_Confused_form_23"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Not got an account? Create an account",
+          "insurer": "Confused",
+          "form": "EU_Confused_form_23"
+        }
+      ],
+      "popularity_score": 0.3333333333333333
+    },
+    "__field_5014": {
+      "field_name": "__field_5014",
+      "common_description": "Name of charity",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5015": {
+      "field_name": "__field_5015",
+      "common_description": "UK charity address",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5016": {
+      "field_name": "__field_5016",
+      "common_description": "UK charity registered number",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5017": {
+      "field_name": "__field_5017",
+      "common_description": "Phone number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5018": {
+      "field_name": "__field_5018",
+      "common_description": "Contact name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5019": {
+      "field_name": "__field_5019",
+      "common_description": "Email address",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5020": {
+      "field_name": "__field_5020",
+      "common_description": "Amount of funding requested",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5022": {
+      "field_name": "__field_5022",
+      "common_description": "Please tell us the reason funding is required",
+      "common_data_type": "text",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "submit": {
+      "field_name": "submit",
+      "common_description": "Name of charity",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 93,
+      "insurers_using": [
+        "Animal Friends",
+        "Agria"
+      ],
+      "variations": [
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_36"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_37"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_38"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_39"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_40"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_41"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_42"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_43"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_44"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_45"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_46"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_47"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_48"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_49"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_50"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_51"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_52"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_53"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_54"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_55"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_56"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_57"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_58"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_59"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_60"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_61"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_36"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_37"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_38"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_39"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_40"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_41"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_42"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_43"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_44"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_45"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_46"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_47"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_48"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_49"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_50"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_51"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_52"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_53"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_54"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_55"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_56"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_57"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_58"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_59"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_60"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_61"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_16"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_17"
+        },
+        {
+          "description": "Full name",
+          "insurer": "Animal Friends",
+          "form": "EU_Animal Friends_form_18"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_36"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_37"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_38"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_39"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_40"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_41"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_42"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_43"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_44"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_45"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_46"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_47"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_48"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_49"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_50"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_51"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_52"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_53"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_54"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_55"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_56"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_57"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_58"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_59"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_60"
+        },
+        {
+          "description": "Stay logged in",
+          "insurer": "Agria",
+          "form": "EU_Agria_form_61"
+        }
+      ],
+      "popularity_score": 0.3333333333333333
+    },
+    "enqe": {
+      "field_name": "enqe",
+      "common_description": "enqe",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5002": {
+      "field_name": "__field_5002",
+      "common_description": "Full name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5003": {
+      "field_name": "__field_5003",
+      "common_description": "Email",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5004": {
+      "field_name": "__field_5004",
+      "common_description": "Pet's name",
+      "common_data_type": "string",
+      "category": "Pet Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5005": {
+      "field_name": "__field_5005",
+      "common_description": "Phone number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5006": {
+      "field_name": "__field_5006",
+      "common_description": "Policy number or postcode",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5007": {
+      "field_name": "__field_5007",
+      "common_description": "Email subject",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_5009": {
+      "field_name": "__field_5009",
+      "common_description": "Your message",
+      "common_data_type": "text",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6191": {
+      "field_name": "__field_6191",
+      "common_description": "Full name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6192": {
+      "field_name": "__field_6192",
+      "common_description": "Email",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6193": {
+      "field_name": "__field_6193",
+      "common_description": "Pet's name",
+      "common_data_type": "string",
+      "category": "Pet Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6194": {
+      "field_name": "__field_6194",
+      "common_description": "Phone number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6195": {
+      "field_name": "__field_6195",
+      "common_description": "Policy number or postcode",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6196": {
+      "field_name": "__field_6196",
+      "common_description": "Email subject",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6198": {
+      "field_name": "__field_6198",
+      "common_description": "Your message",
+      "common_data_type": "text",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6179": {
+      "field_name": "__field_6179",
+      "common_description": "Full name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6180": {
+      "field_name": "__field_6180",
+      "common_description": "Email",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6181": {
+      "field_name": "__field_6181",
+      "common_description": "Pet's name",
+      "common_data_type": "string",
+      "category": "Pet Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6182": {
+      "field_name": "__field_6182",
+      "common_description": "Phone number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6183": {
+      "field_name": "__field_6183",
+      "common_description": "Policy number or postcode",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6184": {
+      "field_name": "__field_6184",
+      "common_description": "Email subject",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "__field_6186": {
+      "field_name": "__field_6186",
+      "common_description": "Your message",
+      "common_data_type": "text",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "producttype": {
+      "field_name": "producttype",
+      "common_description": "productType",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "claimpurpose": {
+      "field_name": "claimpurpose",
+      "common_description": "claimPurpose",
+      "common_data_type": "enum",
+      "category": "Claims Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "otherselection": {
+      "field_name": "otherselection",
+      "common_description": "I'd like to claim for something else",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Animal Friends"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "subject_select": {
+      "field_name": "subject_select",
+      "common_description": "Select the subject of your query",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "issues_select": {
+      "field_name": "issues_select",
+      "common_description": "What do you need help with?",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cfq0-continue": {
+      "field_name": "cfq0-continue",
+      "common_description": "Select the subject of your query",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "q0": {
+      "field_name": "q0",
+      "common_description": "Yes",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "email address": {
+      "field_name": "email address",
+      "common_description": "Email address",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "first name": {
+      "field_name": "first name",
+      "common_description": "First name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "last name": {
+      "field_name": "last name",
+      "common_description": "Last name",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "day": {
+      "field_name": "day",
+      "common_description": "Day",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "month": {
+      "field_name": "month",
+      "common_description": "Month",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "year": {
+      "field_name": "year",
+      "common_description": "Year",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "postcode": {
+      "field_name": "postcode",
+      "common_description": "postcode",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "phone_consent": {
+      "field_name": "phone_consent",
+      "common_description": "Yes",
+      "common_data_type": "enum",
+      "category": "Contact Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "phone number": {
+      "field_name": "phone number",
+      "common_description": "Phone number",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "insurance_bought": {
+      "field_name": "insurance_bought",
+      "common_description": "Yes",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "message_subject": {
+      "field_name": "message_subject",
+      "common_description": "Subject",
+      "common_data_type": "string",
+      "category": "Pet Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "message_content": {
+      "field_name": "message_content",
+      "common_description": "Message",
+      "common_data_type": "text",
+      "category": "Pet Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "but": {
+      "field_name": "but",
+      "common_description": "Email address",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "mod-ai-search--input__79787ff195bf4428998d6f2666670b83": {
+      "field_name": "mod-ai-search--input__79787ff195bf4428998d6f2666670b83",
+      "common_description": "Ask us about anything",
+      "common_data_type": "text",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "showexternalproviders": {
+      "field_name": "showexternalproviders",
+      "common_description": "Not got an account? Create an account",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "email.emailaddress": {
+      "field_name": "email.emailaddress",
+      "common_description": "Email address",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "password": {
+      "field_name": "password",
+      "common_description": "Password",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "submitbtn": {
+      "field_name": "submitbtn",
+      "common_description": "submitBtn",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "continuebtn": {
+      "field_name": "continuebtn",
+      "common_description": "continueBtn",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "rememberlogin": {
+      "field_name": "rememberlogin",
+      "common_description": "Keep me signed in. This saves you having to sign in every time you visit. Don't tick if you're using a shared or public device.",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Confused"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cybotcookiebotdialogbodylevelbuttonnecessary": {
+      "field_name": "cybotcookiebotdialogbodylevelbuttonnecessary",
+      "common_description": "Notwendig",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cybotcookiebotdialogbodylevelbuttonpreferences": {
+      "field_name": "cybotcookiebotdialogbodylevelbuttonpreferences",
+      "common_description": "Präferenzen",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cybotcookiebotdialogbodylevelbuttonstatistics": {
+      "field_name": "cybotcookiebotdialogbodylevelbuttonstatistics",
+      "common_description": "Statistiken",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cybotcookiebotdialogbodylevelbuttonmarketing": {
+      "field_name": "cybotcookiebotdialogbodylevelbuttonmarketing",
+      "common_description": "Marketing",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cybotcookiebotdialogbodylevelbuttonnecessaryinline": {
+      "field_name": "cybotcookiebotdialogbodylevelbuttonnecessaryinline",
+      "common_description": "Unknown Field",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cybotcookiebotdialogbodylevelbuttonpreferencesinline": {
+      "field_name": "cybotcookiebotdialogbodylevelbuttonpreferencesinline",
+      "common_description": "Unknown Field",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cybotcookiebotdialogbodylevelbuttonstatisticsinline": {
+      "field_name": "cybotcookiebotdialogbodylevelbuttonstatisticsinline",
+      "common_description": "Unknown Field",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "cybotcookiebotdialogbodylevelbuttonmarketinginline": {
+      "field_name": "cybotcookiebotdialogbodylevelbuttonmarketinginline",
+      "common_description": "Unknown Field",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 6,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "user": {
+      "field_name": "user",
+      "common_description": "Stay logged in",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 78,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "pass": {
+      "field_name": "pass",
+      "common_description": "Stay logged in",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 78,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "permalogin": {
+      "field_name": "permalogin",
+      "common_description": "Stay logged in",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 78,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "pid": {
+      "field_name": "pid",
+      "common_description": "pid",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 78,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "q": {
+      "field_name": "q",
+      "common_description": "Suchbegriff eingeben",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 12,
+      "insurers_using": [
+        "Allianz",
+        "If"
+      ],
+      "variations": [
+        {
+          "description": "Sök på if.se",
+          "insurer": "If",
+          "form": "EU_If_form_65"
+        },
+        {
+          "description": "Sök på if.se",
+          "insurer": "If",
+          "form": "EU_If_form_66"
+        },
+        {
+          "description": "Sök på if.se",
+          "insurer": "If",
+          "form": "EU_If_form_65"
+        },
+        {
+          "description": "Sök på if.se",
+          "insurer": "If",
+          "form": "EU_If_form_66"
+        },
+        {
+          "description": "Sök på if.se",
+          "insurer": "If",
+          "form": "EU_If_form_65"
+        },
+        {
+          "description": "Sök på if.se",
+          "insurer": "If",
+          "form": "EU_If_form_66"
+        }
+      ],
+      "popularity_score": 0.3333333333333333
+    },
+    "query": {
+      "field_name": "query",
+      "common_description": "Sök",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Agria"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "header-close-search-button": {
+      "field_name": "header-close-search-button",
+      "common_description": "Sök på if.se",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "If"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "email": {
+      "field_name": "email",
+      "common_description": "E-Mail-Adresse",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 6,
+      "insurers_using": [
+        "AGILA",
+        "Allianz"
+      ],
+      "variations": [
+        {
+          "description": "Email",
+          "insurer": "Allianz",
+          "form": "EU_Allianz_form_68"
+        },
+        {
+          "description": "Email",
+          "insurer": "Allianz",
+          "form": "EU_Allianz_form_68"
+        },
+        {
+          "description": "Email",
+          "insurer": "Allianz",
+          "form": "EU_Allianz_form_68"
+        }
+      ],
+      "popularity_score": 0.3333333333333333
+    },
+    "utm_id": {
+      "field_name": "utm_id",
+      "common_description": "E-Mail",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "AGILA"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "nombre": {
+      "field_name": "nombre",
+      "common_description": "Nombre",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Allianz"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "telefono": {
+      "field_name": "telefono",
+      "common_description": "Teléfono",
+      "common_data_type": "phone",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Allianz"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "call_date": {
+      "field_name": "call_date",
+      "common_description": "call_date",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Allianz"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "seguro_interes": {
+      "field_name": "seguro_interes",
+      "common_description": "seguro_interes",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Allianz"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "no-client": {
+      "field_name": "no-client",
+      "common_description": "no-client",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Allianz"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "client": {
+      "field_name": "client",
+      "common_description": "client",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Allianz"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "dni": {
+      "field_name": "dni",
+      "common_description": "DNI",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Allianz"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    },
+    "accept-marketing-new": {
+      "field_name": "accept-marketing-new",
+      "common_description": "Quiero recibir comunicaciones personalizadas de Allianz adaptadas a mi perfil e intereses.",
+      "common_data_type": "boolean",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Allianz"
+      ],
+      "variations": [],
+      "popularity_score": 0.16666666666666666
+    }
+  },
+  "statistics": {
+    "total_insurers": 6,
+    "total_forms": 68,
+    "total_fields": 87,
+    "form_type_distribution": {
+      "General Form": 825,
+      "Claim Form": 15
+    },
+    "data_type_distribution": {
+      "string": 627,
+      "text": 27,
+      "enum": 48,
+      "boolean": 132,
+      "phone": 3,
+      "email": 3
+    },
+    "category_distribution": {
+      "General": 636,
+      "Personal Information": 81,
+      "Pet Information": 39,
+      "Contact Information": 81,
+      "Claims Information": 3
+    }
+  }
+}

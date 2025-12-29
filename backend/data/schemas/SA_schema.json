@@ -1,0 +1,2852 @@
+{
+  "schema_metadata": {
+    "region": "SA",
+    "generated_at": "2025-09-14T11:13:05.760593",
+    "total_records": 489,
+    "schema_version": "2.0",
+    "data_source": "SA_complete_data.csv"
+  },
+  "insurers": {
+    "Porto Seguro": {
+      "insurer_info": {
+        "name": "Porto Seguro",
+        "region": "SA",
+        "forms_count": 1,
+        "fields_count": 3,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "General"
+        ]
+      },
+      "forms": {
+        "SA_Porto Seguro_form_1": {
+          "form_metadata": {
+            "form_name": "SA_Porto Seguro_form_1",
+            "form_type": "General Form",
+            "source_file": "SA_Porto Seguro_form_1.json",
+            "last_updated": "2025-09-14T00:44:12.167696",
+            "fields_count": 3
+          },
+          "fields": {
+            "q": {
+              "field_name": "q",
+              "description": "",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "q"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 1
+        },
+        "data_type_distribution": {
+          "string": 1
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "Bradesco": {
+      "insurer_info": {
+        "name": "Bradesco",
+        "region": "SA",
+        "forms_count": 33,
+        "fields_count": 444,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "Pet Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "SA_Bradesco_form_2": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_2",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_2.json",
+            "last_updated": "2025-09-14T00:47:50.113061",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_3": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_3",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_3.json",
+            "last_updated": "2025-09-14T00:48:00.874801",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_4": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_4",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_4.json",
+            "last_updated": "2025-09-14T00:48:00.884544",
+            "fields_count": 30
+          },
+          "fields": {
+            "form-leads-pf": {
+              "field_name": "form-leads-pf",
+              "description": "form-leads-pf",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "form-leads-pf"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Qual é seu nome completo? ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "cpf": {
+              "field_name": "cpf",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cpf"
+            },
+            "celular": {
+              "field_name": "celular",
+              "description": "Telefone/Celular",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "celular"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "checktelefone": {
+              "field_name": "checktelefone",
+              "description": "checkTelefone",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkTelefone"
+            },
+            "checkemail": {
+              "field_name": "checkemail",
+              "description": "checkEmail",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkEmail"
+            },
+            "contatoerro": {
+              "field_name": "contatoerro",
+              "description": "Telefone/Celular",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contatoErro"
+            },
+            "cep": {
+              "field_name": "cep",
+              "description": "Digite seu CEP",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cep"
+            },
+            "btn-enviar": {
+              "field_name": "btn-enviar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-enviar"
+            }
+          }
+        },
+        "SA_Bradesco_form_5": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_5",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_5.json",
+            "last_updated": "2025-09-14T00:48:00.890185",
+            "fields_count": 12
+          },
+          "fields": {
+            "uf": {
+              "field_name": "uf",
+              "description": "UF ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "uf"
+            },
+            "cidade": {
+              "field_name": "cidade",
+              "description": "Cidade ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "cidade"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Bairro",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "endereco": {
+              "field_name": "endereco",
+              "description": "Endereço ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "endereco"
+            }
+          }
+        },
+        "SA_Bradesco_form_6": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_6",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_6.json",
+            "last_updated": "2025-09-14T00:48:10.641216",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_7": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_7",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_7.json",
+            "last_updated": "2025-09-14T00:48:10.655336",
+            "fields_count": 30
+          },
+          "fields": {
+            "form-leads-pf": {
+              "field_name": "form-leads-pf",
+              "description": "form-leads-pf",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "form-leads-pf"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Qual é seu nome completo? ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "cpf": {
+              "field_name": "cpf",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cpf"
+            },
+            "celular": {
+              "field_name": "celular",
+              "description": "Telefone/Celular",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "celular"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "checktelefone": {
+              "field_name": "checktelefone",
+              "description": "checkTelefone",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkTelefone"
+            },
+            "checkemail": {
+              "field_name": "checkemail",
+              "description": "checkEmail",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkEmail"
+            },
+            "contatoerro": {
+              "field_name": "contatoerro",
+              "description": "Telefone/Celular",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contatoErro"
+            },
+            "cep": {
+              "field_name": "cep",
+              "description": "Digite seu CEP",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cep"
+            },
+            "btn-enviar": {
+              "field_name": "btn-enviar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-enviar"
+            }
+          }
+        },
+        "SA_Bradesco_form_8": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_8",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_8.json",
+            "last_updated": "2025-09-14T00:48:10.663400",
+            "fields_count": 12
+          },
+          "fields": {
+            "uf": {
+              "field_name": "uf",
+              "description": "UF ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "uf"
+            },
+            "cidade": {
+              "field_name": "cidade",
+              "description": "Cidade ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "cidade"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Bairro",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "endereco": {
+              "field_name": "endereco",
+              "description": "Endereço ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "endereco"
+            }
+          }
+        },
+        "SA_Bradesco_form_9": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_9",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_9.json",
+            "last_updated": "2025-09-14T00:48:20.373114",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_10": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_10",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_10.json",
+            "last_updated": "2025-09-14T00:48:20.382660",
+            "fields_count": 36
+          },
+          "fields": {
+            "form-leads-pj": {
+              "field_name": "form-leads-pj",
+              "description": "form-leads-pj",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "form-leads-pj"
+            },
+            "nomeempresa": {
+              "field_name": "nomeempresa",
+              "description": "Qual é o nome de sua empresa? ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nomeEmpresa"
+            },
+            "cnpj": {
+              "field_name": "cnpj",
+              "description": "CNPJ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cnpj"
+            },
+            "nomecontato": {
+              "field_name": "nomecontato",
+              "description": "Nome do contato responsável pela empresa",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nomeContato"
+            },
+            "numerofuncionarios": {
+              "field_name": "numerofuncionarios",
+              "description": "Número de funcionários",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "numerofuncionarios"
+            },
+            "celular": {
+              "field_name": "celular",
+              "description": "Telefone/Celular",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "celular"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "checktelefone": {
+              "field_name": "checktelefone",
+              "description": "checkTelefone",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkTelefone"
+            },
+            "checkemail": {
+              "field_name": "checkemail",
+              "description": "checkEmail",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkEmail"
+            },
+            "contatoerro": {
+              "field_name": "contatoerro",
+              "description": "Telefone/Celular",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contatoErro"
+            },
+            "cep": {
+              "field_name": "cep",
+              "description": "Digite seu CEP",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cep"
+            },
+            "btn-enviar": {
+              "field_name": "btn-enviar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-enviar"
+            }
+          }
+        },
+        "SA_Bradesco_form_11": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_11",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_11.json",
+            "last_updated": "2025-09-14T00:48:20.389262",
+            "fields_count": 12
+          },
+          "fields": {
+            "uf": {
+              "field_name": "uf",
+              "description": "UF ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "uf"
+            },
+            "cidade": {
+              "field_name": "cidade",
+              "description": "Cidade ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "cidade"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Bairro",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "endereco": {
+              "field_name": "endereco",
+              "description": "Endereço ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "endereco"
+            }
+          }
+        },
+        "SA_Bradesco_form_12": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_12",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_12.json",
+            "last_updated": "2025-09-14T00:48:30.756933",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_13": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_13",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_13.json",
+            "last_updated": "2025-09-14T00:48:30.776586",
+            "fields_count": 21
+          },
+          "fields": {
+            "slc-categoria": {
+              "field_name": "slc-categoria",
+              "description": "Categoria",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "Species_codes.cat",
+              "grouped_category": "Pet Information",
+              "original_field_name": "slc-categoria"
+            },
+            "slc-marca": {
+              "field_name": "slc-marca",
+              "description": "Marca do veículo",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "slc-marca"
+            },
+            "ipt-endereco-autofill": {
+              "field_name": "ipt-endereco-autofill",
+              "description": "Onde você se encontra",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "ipt-endereco-autofill"
+            },
+            "btn-preencher-endereco": {
+              "field_name": "btn-preencher-endereco",
+              "description": "Onde você se encontra",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "btn-preencher-endereco"
+            },
+            "ipt-endereco": {
+              "field_name": "ipt-endereco",
+              "description": "Endereço",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "ipt-endereco"
+            },
+            "btn-raio": {
+              "field_name": "btn-raio",
+              "description": "btn-raio",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-raio"
+            },
+            "btn-buscaoficinas-buscar": {
+              "field_name": "btn-buscaoficinas-buscar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-buscaoficinas-buscar"
+            }
+          }
+        },
+        "SA_Bradesco_form_14": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_14",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_14.json",
+            "last_updated": "2025-09-14T00:48:40.398648",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_15": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_15",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_15.json",
+            "last_updated": "2025-09-14T00:48:40.406135",
+            "fields_count": 30
+          },
+          "fields": {
+            "form-leads-pf": {
+              "field_name": "form-leads-pf",
+              "description": "form-leads-pf",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "form-leads-pf"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Qual é seu nome completo? ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "cpf": {
+              "field_name": "cpf",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cpf"
+            },
+            "celular": {
+              "field_name": "celular",
+              "description": "Telefone/Celular",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "celular"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "checktelefone": {
+              "field_name": "checktelefone",
+              "description": "checkTelefone",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkTelefone"
+            },
+            "checkemail": {
+              "field_name": "checkemail",
+              "description": "checkEmail",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkEmail"
+            },
+            "contatoerro": {
+              "field_name": "contatoerro",
+              "description": "Telefone/Celular",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contatoErro"
+            },
+            "cep": {
+              "field_name": "cep",
+              "description": "Digite seu CEP",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cep"
+            },
+            "btn-enviar": {
+              "field_name": "btn-enviar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-enviar"
+            }
+          }
+        },
+        "SA_Bradesco_form_16": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_16",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_16.json",
+            "last_updated": "2025-09-14T00:48:40.415944",
+            "fields_count": 12
+          },
+          "fields": {
+            "uf": {
+              "field_name": "uf",
+              "description": "UF ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "uf"
+            },
+            "cidade": {
+              "field_name": "cidade",
+              "description": "Cidade ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "cidade"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Bairro",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "endereco": {
+              "field_name": "endereco",
+              "description": "Endereço ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "endereco"
+            }
+          }
+        },
+        "SA_Bradesco_form_17": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_17",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_17.json",
+            "last_updated": "2025-09-14T00:48:49.865327",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_18": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_18",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_18.json",
+            "last_updated": "2025-09-14T00:48:49.874161",
+            "fields_count": 30
+          },
+          "fields": {
+            "form-leads-pf": {
+              "field_name": "form-leads-pf",
+              "description": "form-leads-pf",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "form-leads-pf"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Qual é seu nome completo? ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "cpf": {
+              "field_name": "cpf",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cpf"
+            },
+            "celular": {
+              "field_name": "celular",
+              "description": "Telefone/Celular",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "celular"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "checktelefone": {
+              "field_name": "checktelefone",
+              "description": "checkTelefone",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkTelefone"
+            },
+            "checkemail": {
+              "field_name": "checkemail",
+              "description": "checkEmail",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkEmail"
+            },
+            "contatoerro": {
+              "field_name": "contatoerro",
+              "description": "Telefone/Celular",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contatoErro"
+            },
+            "cep": {
+              "field_name": "cep",
+              "description": "Digite seu CEP",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cep"
+            },
+            "btn-enviar": {
+              "field_name": "btn-enviar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-enviar"
+            }
+          }
+        },
+        "SA_Bradesco_form_19": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_19",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_19.json",
+            "last_updated": "2025-09-14T00:48:49.879230",
+            "fields_count": 12
+          },
+          "fields": {
+            "uf": {
+              "field_name": "uf",
+              "description": "UF ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "uf"
+            },
+            "cidade": {
+              "field_name": "cidade",
+              "description": "Cidade ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "cidade"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Bairro",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "endereco": {
+              "field_name": "endereco",
+              "description": "Endereço ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "endereco"
+            }
+          }
+        },
+        "SA_Bradesco_form_20": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_20",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_20.json",
+            "last_updated": "2025-09-14T00:49:06.325741",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_21": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_21",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_21.json",
+            "last_updated": "2025-09-14T00:49:06.332794",
+            "fields_count": 27
+          },
+          "fields": {
+            "csrftoken": {
+              "field_name": "csrftoken",
+              "description": "CPF / CNPJ ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "csrftoken"
+            },
+            "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj": {
+              "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj",
+              "description": "CPF / CNPJ ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:cpfcnpj"
+            },
+            "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice": {
+              "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice",
+              "description": "Apólice ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:apolice"
+            },
+            "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices": {
+              "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices",
+              "description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices"
+            },
+            "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m": {
+              "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m",
+              "description": "Email ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1m"
+            },
+            "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail": {
+              "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail",
+              "description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail"
+            },
+            "g-recaptcha-response": {
+              "field_name": "g-recaptcha-response",
+              "description": "g-recaptcha-response",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "g-recaptcha-response"
+            },
+            "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r": {
+              "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r",
+              "description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r"
+            },
+            "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t": {
+              "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t",
+              "description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t"
+            }
+          }
+        },
+        "SA_Bradesco_form_22": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_22",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_22.json",
+            "last_updated": "2025-09-14T00:49:23.225350",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_23": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_23",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_23.json",
+            "last_updated": "2025-09-14T00:49:23.231293",
+            "fields_count": 30
+          },
+          "fields": {
+            "form-leads-pf": {
+              "field_name": "form-leads-pf",
+              "description": "form-leads-pf",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "form-leads-pf"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Qual é seu nome completo? ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "cpf": {
+              "field_name": "cpf",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cpf"
+            },
+            "celular": {
+              "field_name": "celular",
+              "description": "Telefone/Celular",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "celular"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "checktelefone": {
+              "field_name": "checktelefone",
+              "description": "checkTelefone",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkTelefone"
+            },
+            "checkemail": {
+              "field_name": "checkemail",
+              "description": "checkEmail",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkEmail"
+            },
+            "contatoerro": {
+              "field_name": "contatoerro",
+              "description": "Telefone/Celular",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contatoErro"
+            },
+            "cep": {
+              "field_name": "cep",
+              "description": "Digite seu CEP",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cep"
+            },
+            "btn-enviar": {
+              "field_name": "btn-enviar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-enviar"
+            }
+          }
+        },
+        "SA_Bradesco_form_24": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_24",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_24.json",
+            "last_updated": "2025-09-14T00:49:23.235311",
+            "fields_count": 12
+          },
+          "fields": {
+            "uf": {
+              "field_name": "uf",
+              "description": "UF ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "uf"
+            },
+            "cidade": {
+              "field_name": "cidade",
+              "description": "Cidade ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "cidade"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Bairro",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "endereco": {
+              "field_name": "endereco",
+              "description": "Endereço ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "endereco"
+            }
+          }
+        },
+        "SA_Bradesco_form_25": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_25",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_25.json",
+            "last_updated": "2025-09-14T00:49:27.740434",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_26": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_26",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_26.json",
+            "last_updated": "2025-09-14T00:49:27.747473",
+            "fields_count": 30
+          },
+          "fields": {
+            "form-leads-pf": {
+              "field_name": "form-leads-pf",
+              "description": "form-leads-pf",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "form-leads-pf"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Qual é seu nome completo? ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "cpf": {
+              "field_name": "cpf",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cpf"
+            },
+            "celular": {
+              "field_name": "celular",
+              "description": "Telefone/Celular",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "celular"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "checktelefone": {
+              "field_name": "checktelefone",
+              "description": "checkTelefone",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkTelefone"
+            },
+            "checkemail": {
+              "field_name": "checkemail",
+              "description": "checkEmail",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkEmail"
+            },
+            "contatoerro": {
+              "field_name": "contatoerro",
+              "description": "Telefone/Celular",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contatoErro"
+            },
+            "cep": {
+              "field_name": "cep",
+              "description": "Digite seu CEP",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cep"
+            },
+            "btn-enviar": {
+              "field_name": "btn-enviar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-enviar"
+            }
+          }
+        },
+        "SA_Bradesco_form_27": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_27",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_27.json",
+            "last_updated": "2025-09-14T00:49:27.752307",
+            "fields_count": 12
+          },
+          "fields": {
+            "uf": {
+              "field_name": "uf",
+              "description": "UF ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "uf"
+            },
+            "cidade": {
+              "field_name": "cidade",
+              "description": "Cidade ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "cidade"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Bairro",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "endereco": {
+              "field_name": "endereco",
+              "description": "Endereço ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "endereco"
+            }
+          }
+        },
+        "SA_Bradesco_form_28": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_28",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_28.json",
+            "last_updated": "2025-09-14T00:49:40.597888",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_29": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_29",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_29.json",
+            "last_updated": "2025-09-14T00:49:49.718552",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_30": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_30",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_30.json",
+            "last_updated": "2025-09-14T00:50:07.340857",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_31": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_31",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_31.json",
+            "last_updated": "2025-09-14T00:50:07.347549",
+            "fields_count": 12
+          },
+          "fields": {
+            "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f": {
+              "field_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:j_id_f"
+            },
+            "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h": {
+              "field_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h",
+              "description": "Data de nascimento ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:j_id_h"
+            },
+            "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo": {
+              "field_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo",
+              "description": "Sexo ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:sexo"
+            },
+            "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit": {
+              "field_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b_SUBMIT"
+            }
+          }
+        },
+        "SA_Bradesco_form_32": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_32",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_32.json",
+            "last_updated": "2025-09-14T00:50:17.560804",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você procura?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Bradesco_form_33": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_33",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_33.json",
+            "last_updated": "2025-09-14T00:50:17.568163",
+            "fields_count": 30
+          },
+          "fields": {
+            "form-leads-pf": {
+              "field_name": "form-leads-pf",
+              "description": "form-leads-pf",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "form-leads-pf"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Qual é seu nome completo? ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "cpf": {
+              "field_name": "cpf",
+              "description": "CPF ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cpf"
+            },
+            "celular": {
+              "field_name": "celular",
+              "description": "Telefone/Celular",
+              "data_type": "phone",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "celular"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "checktelefone": {
+              "field_name": "checktelefone",
+              "description": "checkTelefone",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkTelefone"
+            },
+            "checkemail": {
+              "field_name": "checkemail",
+              "description": "checkEmail",
+              "data_type": "boolean",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "checkEmail"
+            },
+            "contatoerro": {
+              "field_name": "contatoerro",
+              "description": "Telefone/Celular",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "contatoErro"
+            },
+            "cep": {
+              "field_name": "cep",
+              "description": "Digite seu CEP",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "cep"
+            },
+            "btn-enviar": {
+              "field_name": "btn-enviar",
+              "description": "Unknown Field",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "btn-enviar"
+            }
+          }
+        },
+        "SA_Bradesco_form_34": {
+          "form_metadata": {
+            "form_name": "SA_Bradesco_form_34",
+            "form_type": "General Form",
+            "source_file": "SA_Bradesco_form_34.json",
+            "last_updated": "2025-09-14T00:50:17.573055",
+            "fields_count": 12
+          },
+          "fields": {
+            "uf": {
+              "field_name": "uf",
+              "description": "UF ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "uf"
+            },
+            "cidade": {
+              "field_name": "cidade",
+              "description": "Cidade ",
+              "data_type": "enum",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "cidade"
+            },
+            "nome": {
+              "field_name": "nome",
+              "description": "Bairro",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "nome"
+            },
+            "endereco": {
+              "field_name": "endereco",
+              "description": "Endereço ",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "endereco"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 69,
+          "Personal Information": 17,
+          "Contact Information": 61,
+          "Pet Information": 1
+        },
+        "data_type_distribution": {
+          "string": 97,
+          "enum": 27,
+          "phone": 8,
+          "boolean": 16
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "Mapfre": {
+      "insurer_info": {
+        "name": "Mapfre",
+        "region": "SA",
+        "forms_count": 6,
+        "fields_count": 18,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "General"
+        ]
+      },
+      "forms": {
+        "SA_Mapfre_form_35": {
+          "form_metadata": {
+            "form_name": "SA_Mapfre_form_35",
+            "form_type": "General Form",
+            "source_file": "SA_Mapfre_form_35.json",
+            "last_updated": "2025-09-14T00:53:35.470327",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você precisa?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Mapfre_form_36": {
+          "form_metadata": {
+            "form_name": "SA_Mapfre_form_36",
+            "form_type": "General Form",
+            "source_file": "SA_Mapfre_form_36.json",
+            "last_updated": "2025-09-14T00:53:43.840258",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você precisa?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Mapfre_form_37": {
+          "form_metadata": {
+            "form_name": "SA_Mapfre_form_37",
+            "form_type": "General Form",
+            "source_file": "SA_Mapfre_form_37.json",
+            "last_updated": "2025-09-14T00:53:51.414642",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você precisa?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Mapfre_form_38": {
+          "form_metadata": {
+            "form_name": "SA_Mapfre_form_38",
+            "form_type": "General Form",
+            "source_file": "SA_Mapfre_form_38.json",
+            "last_updated": "2025-09-14T00:54:02.787876",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você precisa?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Mapfre_form_39": {
+          "form_metadata": {
+            "form_name": "SA_Mapfre_form_39",
+            "form_type": "General Form",
+            "source_file": "SA_Mapfre_form_39.json",
+            "last_updated": "2025-09-14T00:54:09.038323",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você precisa?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        },
+        "SA_Mapfre_form_40": {
+          "form_metadata": {
+            "form_name": "SA_Mapfre_form_40",
+            "form_type": "General Form",
+            "source_file": "SA_Mapfre_form_40.json",
+            "last_updated": "2025-09-14T00:54:15.511134",
+            "fields_count": 3
+          },
+          "fields": {
+            "query": {
+              "field_name": "query",
+              "description": "O que você precisa?",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "query"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 6
+        },
+        "data_type_distribution": {
+          "string": 6
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    },
+    "Sancorseguros": {
+      "insurer_info": {
+        "name": "Sancorseguros",
+        "region": "SA",
+        "forms_count": 1,
+        "fields_count": 24,
+        "form_types": [
+          "General Form"
+        ],
+        "categories_covered": [
+          "Personal Information",
+          "General",
+          "Contact Information"
+        ]
+      },
+      "forms": {
+        "SA_Sancorseguros_form_41": {
+          "form_metadata": {
+            "form_name": "SA_Sancorseguros_form_41",
+            "form_type": "General Form",
+            "source_file": "SA_Sancorseguros_form_41.json",
+            "last_updated": "2025-09-14T00:55:01.779724",
+            "fields_count": 24
+          },
+          "fields": {
+            "hiredate": {
+              "field_name": "hiredate",
+              "description": "Fecha de Contratación",
+              "data_type": "date",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "hireDate"
+            },
+            "numberreference": {
+              "field_name": "numberreference",
+              "description": "Nro. de referencia",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "numberReference"
+            },
+            "name": {
+              "field_name": "name",
+              "description": "Nombre y Apellido",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Personal Information",
+              "original_field_name": "name"
+            },
+            "documentnumber": {
+              "field_name": "documentnumber",
+              "description": "documentNumber",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "documentNumber"
+            },
+            "email": {
+              "field_name": "email",
+              "description": "Email",
+              "data_type": "email",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "email"
+            },
+            "areacode": {
+              "field_name": "areacode",
+              "description": "Cod Área",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "areaCode"
+            },
+            "phonenumber": {
+              "field_name": "phonenumber",
+              "description": "Número",
+              "data_type": "string",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "Contact Information",
+              "original_field_name": "phoneNumber"
+            },
+            "description": {
+              "field_name": "description",
+              "description": "Motivo",
+              "data_type": "text",
+              "acord_hint": "",
+              "codeset_reference": "",
+              "grouped_category": "General",
+              "original_field_name": "description"
+            }
+          }
+        }
+      },
+      "field_summary": {
+        "category_distribution": {
+          "General": 5,
+          "Personal Information": 1,
+          "Contact Information": 2
+        },
+        "data_type_distribution": {
+          "date": 1,
+          "string": 5,
+          "email": 1,
+          "text": 1
+        },
+        "most_common_category": "General",
+        "most_common_data_type": "string"
+      }
+    }
+  },
+  "field_definitions": {
+    "q": {
+      "field_name": "q",
+      "common_description": "",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Porto Seguro"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "query": {
+      "field_name": "query",
+      "common_description": "O que você procura?",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 60,
+      "insurers_using": [
+        "Mapfre",
+        "Bradesco"
+      ],
+      "variations": [
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_35"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_36"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_37"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_38"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_39"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_40"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_35"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_36"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_37"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_38"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_39"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_40"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_35"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_36"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_37"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_38"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_39"
+        },
+        {
+          "description": "O que você precisa?",
+          "insurer": "Mapfre",
+          "form": "SA_Mapfre_form_40"
+        }
+      ],
+      "popularity_score": 0.5
+    },
+    "form-leads-pf": {
+      "field_name": "form-leads-pf",
+      "common_description": "form-leads-pf",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 21,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "nome": {
+      "field_name": "nome",
+      "common_description": "Qual é seu nome completo? ",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 45,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_5"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_8"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_11"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_16"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_19"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_24"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_27"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_34"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_5"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_8"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_11"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_16"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_19"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_24"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_27"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_34"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_5"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_8"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_11"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_16"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_19"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_24"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_27"
+        },
+        {
+          "description": "Bairro",
+          "insurer": "Bradesco",
+          "form": "SA_Bradesco_form_34"
+        }
+      ],
+      "popularity_score": 0.25
+    },
+    "cpf": {
+      "field_name": "cpf",
+      "common_description": "CPF ",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 21,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "celular": {
+      "field_name": "celular",
+      "common_description": "Telefone/Celular",
+      "common_data_type": "phone",
+      "category": "Contact Information",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "email": {
+      "field_name": "email",
+      "common_description": "Email",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 27,
+      "insurers_using": [
+        "Bradesco",
+        "Sancorseguros"
+      ],
+      "variations": [],
+      "popularity_score": 0.5
+    },
+    "checktelefone": {
+      "field_name": "checktelefone",
+      "common_description": "checkTelefone",
+      "common_data_type": "boolean",
+      "category": "Contact Information",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "checkemail": {
+      "field_name": "checkemail",
+      "common_description": "checkEmail",
+      "common_data_type": "boolean",
+      "category": "Contact Information",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "contatoerro": {
+      "field_name": "contatoerro",
+      "common_description": "Telefone/Celular",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "cep": {
+      "field_name": "cep",
+      "common_description": "Digite seu CEP",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "btn-enviar": {
+      "field_name": "btn-enviar",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "uf": {
+      "field_name": "uf",
+      "common_description": "UF ",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "cidade": {
+      "field_name": "cidade",
+      "common_description": "Cidade ",
+      "common_data_type": "enum",
+      "category": "Contact Information",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "endereco": {
+      "field_name": "endereco",
+      "common_description": "Endereço ",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 24,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "form-leads-pj": {
+      "field_name": "form-leads-pj",
+      "common_description": "form-leads-pj",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "nomeempresa": {
+      "field_name": "nomeempresa",
+      "common_description": "Qual é o nome de sua empresa? ",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "cnpj": {
+      "field_name": "cnpj",
+      "common_description": "CNPJ",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "nomecontato": {
+      "field_name": "nomecontato",
+      "common_description": "Nome do contato responsável pela empresa",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "numerofuncionarios": {
+      "field_name": "numerofuncionarios",
+      "common_description": "Número de funcionários",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "slc-categoria": {
+      "field_name": "slc-categoria",
+      "common_description": "Categoria",
+      "common_data_type": "enum",
+      "category": "Pet Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "slc-marca": {
+      "field_name": "slc-marca",
+      "common_description": "Marca do veículo",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "ipt-endereco-autofill": {
+      "field_name": "ipt-endereco-autofill",
+      "common_description": "Onde você se encontra",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "btn-preencher-endereco": {
+      "field_name": "btn-preencher-endereco",
+      "common_description": "Onde você se encontra",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "ipt-endereco": {
+      "field_name": "ipt-endereco",
+      "common_description": "Endereço",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "btn-raio": {
+      "field_name": "btn-raio",
+      "common_description": "btn-raio",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "btn-buscaoficinas-buscar": {
+      "field_name": "btn-buscaoficinas-buscar",
+      "common_description": "Unknown Field",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "csrftoken": {
+      "field_name": "csrftoken",
+      "common_description": "CPF / CNPJ ",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj": {
+      "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj",
+      "common_description": "CPF / CNPJ ",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice": {
+      "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice",
+      "common_description": "Apólice ",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices": {
+      "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices",
+      "common_description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m": {
+      "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m",
+      "common_description": "Email ",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail": {
+      "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail",
+      "common_description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "g-recaptcha-response": {
+      "field_name": "g-recaptcha-response",
+      "common_description": "g-recaptcha-response",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r": {
+      "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r",
+      "common_description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t": {
+      "field_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t",
+      "common_description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f": {
+      "field_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f",
+      "common_description": "CPF ",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h": {
+      "field_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h",
+      "common_description": "Data de nascimento ",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo": {
+      "field_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo",
+      "common_description": "Sexo ",
+      "common_data_type": "enum",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit": {
+      "field_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit",
+      "common_description": "CPF ",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Bradesco"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "hiredate": {
+      "field_name": "hiredate",
+      "common_description": "Fecha de Contratación",
+      "common_data_type": "date",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Sancorseguros"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "numberreference": {
+      "field_name": "numberreference",
+      "common_description": "Nro. de referencia",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Sancorseguros"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "name": {
+      "field_name": "name",
+      "common_description": "Nombre y Apellido",
+      "common_data_type": "string",
+      "category": "Personal Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Sancorseguros"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "documentnumber": {
+      "field_name": "documentnumber",
+      "common_description": "documentNumber",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Sancorseguros"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "areacode": {
+      "field_name": "areacode",
+      "common_description": "Cod Área",
+      "common_data_type": "string",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Sancorseguros"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "phonenumber": {
+      "field_name": "phonenumber",
+      "common_description": "Número",
+      "common_data_type": "string",
+      "category": "Contact Information",
+      "usage_count": 3,
+      "insurers_using": [
+        "Sancorseguros"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    },
+    "description": {
+      "field_name": "description",
+      "common_description": "Motivo",
+      "common_data_type": "text",
+      "category": "General",
+      "usage_count": 3,
+      "insurers_using": [
+        "Sancorseguros"
+      ],
+      "variations": [],
+      "popularity_score": 0.25
+    }
+  },
+  "statistics": {
+    "total_insurers": 4,
+    "total_forms": 41,
+    "total_fields": 47,
+    "form_type_distribution": {
+      "General Form": 489
+    },
+    "data_type_distribution": {
+      "string": 327,
+      "enum": 81,
+      "phone": 24,
+      "boolean": 48,
+      "date": 3,
+      "email": 3,
+      "text": 3
+    },
+    "category_distribution": {
+      "General": 243,
+      "Personal Information": 54,
+      "Contact Information": 189,
+      "Pet Information": 3
+    }
+  }
+}

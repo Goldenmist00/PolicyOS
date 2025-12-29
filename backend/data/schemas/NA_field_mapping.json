@@ -1,0 +1,440 @@
+{
+  "region": "NA",
+  "generated_at": "2025-09-14T11:13:05.756976",
+  "field_mappings": {
+    "petname": {
+      "standard_name": "petname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Pet’s Name ",
+      "usage_frequency": 21,
+      "insurers_count": 2,
+      "popularity_score": 0.4
+    },
+    "petspecies": {
+      "standard_name": "petspecies",
+      "category": "Pet Information",
+      "data_type": "enum",
+      "description": "Dog",
+      "usage_frequency": 30,
+      "insurers_count": 2,
+      "popularity_score": 0.4
+    },
+    "zipcode": {
+      "standard_name": "zipcode",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Zip Code ",
+      "usage_frequency": 36,
+      "insurers_count": 2,
+      "popularity_score": 0.4
+    },
+    "petname-footer": {
+      "standard_name": "petname-footer",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Your Pet's Name",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "petsname": {
+      "standard_name": "petsname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "What's your pet's name? ",
+      "usage_frequency": 9,
+      "insurers_count": 2,
+      "popularity_score": 0.4
+    },
+    "choage": {
+      "standard_name": "choage",
+      "category": "Pet Information",
+      "data_type": "enum",
+      "description": "How old is your pet? ",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "petsex": {
+      "standard_name": "petsex",
+      "category": "Pet Information",
+      "data_type": "enum",
+      "description": "Female",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "inputbreedlist": {
+      "standard_name": "inputbreedlist",
+      "category": "Pet Information",
+      "data_type": "string",
+      "description": "Do you know the breed? ",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "emailaddress": {
+      "standard_name": "emailaddress",
+      "category": "Contact Information",
+      "data_type": "email",
+      "description": "What's your email? ",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "6": {
+      "standard_name": "6",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Yes, use the same coverage",
+      "usage_frequency": 15,
+      "insurers_count": 2,
+      "popularity_score": 0.4
+    },
+    "7": {
+      "standard_name": "7",
+      "category": "General",
+      "data_type": "enum",
+      "description": "No, I would like to customize 's coverage",
+      "usage_frequency": 15,
+      "insurers_count": 2,
+      "popularity_score": 0.4
+    },
+    "email": {
+      "standard_name": "email",
+      "category": "Contact Information",
+      "data_type": "email",
+      "description": "Email Address ",
+      "usage_frequency": 6,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "pet-name": {
+      "standard_name": "pet-name",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Please enter your pet's name",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "prioritycode": {
+      "standard_name": "prioritycode",
+      "category": "General",
+      "data_type": "string",
+      "description": "Priority Code: ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "lastname": {
+      "standard_name": "lastname",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Last Name",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "nrdsid": {
+      "standard_name": "nrdsid",
+      "category": "General",
+      "data_type": "string",
+      "description": "NRDS ID#",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "query": {
+      "standard_name": "query",
+      "category": "General",
+      "data_type": "string",
+      "description": "SEARCH",
+      "usage_frequency": 39,
+      "insurers_count": 2,
+      "popularity_score": 0.4
+    },
+    "overlayerback": {
+      "standard_name": "overlayerback",
+      "category": "General",
+      "data_type": "string",
+      "description": "SEARCH",
+      "usage_frequency": 39,
+      "insurers_count": 2,
+      "popularity_score": 0.4
+    },
+    "login-select-tooltip": {
+      "standard_name": "login-select-tooltip",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Select Login Type",
+      "usage_frequency": 30,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "biz-account-type": {
+      "standard_name": "biz-account-type",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Business Account Type",
+      "usage_frequency": 30,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "biz-account-purpose": {
+      "standard_name": "biz-account-purpose",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Business Account Purpose",
+      "usage_frequency": 30,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "broker-account-type": {
+      "standard_name": "broker-account-type",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Broker Account Type",
+      "usage_frequency": 30,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "username": {
+      "standard_name": "username",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Username",
+      "usage_frequency": 30,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "password": {
+      "standard_name": "password",
+      "category": "General",
+      "data_type": "string",
+      "description": "Password",
+      "usage_frequency": 30,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "search_block_form": {
+      "standard_name": "search_block_form",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "op": {
+      "standard_name": "op",
+      "category": "General",
+      "data_type": "string",
+      "description": "op",
+      "usage_frequency": 18,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "form_build_id": {
+      "standard_name": "form_build_id",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search",
+      "usage_frequency": 18,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "form_id": {
+      "standard_name": "form_id",
+      "category": "General",
+      "data_type": "string",
+      "description": "Search",
+      "usage_frequency": 18,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "submitted[sbp_first_name]": {
+      "standard_name": "submitted[sbp_first_name]",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First Name ",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "submitted[sbp_last_name]": {
+      "standard_name": "submitted[sbp_last_name]",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Last Name ",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "submitted[mail]": {
+      "standard_name": "submitted[mail]",
+      "category": "Contact Information",
+      "data_type": "email",
+      "description": "Email Address ",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "submitted[mobile_phone]": {
+      "standard_name": "submitted[mobile_phone]",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Mobile Number",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "submitted[cid]": {
+      "standard_name": "submitted[cid]",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First Name ",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "details[sid]": {
+      "standard_name": "details[sid]",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "First Name ",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    },
+    "email-address": {
+      "standard_name": "email-address",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Leave this field blank",
+      "usage_frequency": 9,
+      "insurers_count": 1,
+      "popularity_score": 0.2
+    }
+  },
+  "category_mappings": {
+    "Personal Information": [
+      "petname",
+      "petname-footer",
+      "petsname",
+      "pet-name",
+      "lastname",
+      "username",
+      "submitted[sbp_first_name]",
+      "submitted[sbp_last_name]",
+      "submitted[cid]",
+      "details[sid]"
+    ],
+    "Pet Information": [
+      "petspecies",
+      "choage",
+      "petsex",
+      "inputbreedlist"
+    ],
+    "Contact Information": [
+      "zipcode",
+      "emailaddress",
+      "email",
+      "submitted[mail]",
+      "submitted[mobile_phone]",
+      "email-address"
+    ],
+    "General": [
+      "6",
+      "7",
+      "prioritycode",
+      "nrdsid",
+      "query",
+      "overlayerback",
+      "login-select-tooltip",
+      "biz-account-type",
+      "biz-account-purpose",
+      "broker-account-type",
+      "password",
+      "search_block_form",
+      "op",
+      "form_build_id",
+      "form_id"
+    ]
+  },
+  "cross_insurer_fields": [
+    {
+      "field_name": "query",
+      "insurers": [
+        "Metlife",
+        "Petfirst"
+      ],
+      "usage_count": 39,
+      "category": "General"
+    },
+    {
+      "field_name": "overlayerback",
+      "insurers": [
+        "Metlife",
+        "Petfirst"
+      ],
+      "usage_count": 39,
+      "category": "General"
+    },
+    {
+      "field_name": "zipcode",
+      "insurers": [
+        "Hartville",
+        "ASPCA"
+      ],
+      "usage_count": 36,
+      "category": "Contact Information"
+    },
+    {
+      "field_name": "petspecies",
+      "insurers": [
+        "Hartville",
+        "ASPCA"
+      ],
+      "usage_count": 30,
+      "category": "Pet Information"
+    },
+    {
+      "field_name": "petname",
+      "insurers": [
+        "Hartville",
+        "ASPCA"
+      ],
+      "usage_count": 21,
+      "category": "Personal Information"
+    },
+    {
+      "field_name": "6",
+      "insurers": [
+        "Hartville",
+        "ASPCA"
+      ],
+      "usage_count": 15,
+      "category": "General"
+    },
+    {
+      "field_name": "7",
+      "insurers": [
+        "Hartville",
+        "ASPCA"
+      ],
+      "usage_count": 15,
+      "category": "General"
+    },
+    {
+      "field_name": "petsname",
+      "insurers": [
+        "Hartville",
+        "ASPCA"
+      ],
+      "usage_count": 9,
+      "category": "Personal Information"
+    }
+  ]
+}

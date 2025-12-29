@@ -1,0 +1,104 @@
+{
+  "regions": {
+    "AF": {
+      "region_name": "Africa",
+      "countries": ["South Africa", "Kenya", "Nigeria", "Egypt"],
+      "target_websites": [
+        "https://www.santam.co.za/personal/pet-insurance/",
+        "https://www.outsurance.co.za/pet-insurance/",
+        "https://www.miway.co.za/pet-insurance/",
+        "https://www.dotsure.co.za/pet-insurance/",
+        "https://www.petplan.co.za/",
+        "https://www.petinsurance.co.za/"
+      ],
+      "major_insurers": ["Santam", "Outsurance", "MiWay", "DotSure", "PetPlan"]
+    },
+    "APAC": {
+      "region_name": "Asia-Pacific",
+      "countries": ["Australia", "Japan", "Singapore", "India", "New Zealand"],
+      "target_websites": [
+        "https://www.petinsurance.com.au/",
+        "https://www.budgetdirect.com.au/pet-insurance/",
+        "https://www.woolworths.com.au/shop/discover/insurance/pet",
+        "https://www.aami.com.au/pet-insurance.html",
+        "https://www.medibank.com.au/health-insurance/pet-insurance/",
+        "https://www.nib.com.au/pet-insurance",
+        "https://www.petplan.com.au/",
+        "https://www.animalia.com.au/",
+        "https://www.bajajallianz.com/pet-insurance/",
+        "https://www.tataaia.com/pet-insurance/"
+      ],
+      "major_insurers": ["Budget Direct", "AAMI", "Medibank", "NIB", "PetPlan", "Bajaj Allianz"]
+    },
+    "CA": {
+      "region_name": "Canada",
+      "countries": ["Canada"],
+      "target_websites": [
+        "https://www.petplan.ca/",
+        "https://www.trupanion.ca/",
+        "https://www.petsecure.com/",
+        "https://www.desjardins.com/ca/personal/insurance/pet-insurance/",
+        "https://www.sonnet.ca/pet-insurance",
+        "https://www.intact.ca/personal-insurance/pet-insurance/",
+        "https://www.rbc.com/insurance/pet/",
+        "https://www.td.com/ca/en/insurance/pet-insurance/"
+      ],
+      "major_insurers": ["PetPlan", "Trupanion", "PetSecure", "Desjardins", "Sonnet", "Intact", "RBC", "TD"]
+    },
+    "EU": {
+      "region_name": "Europe",
+      "countries": ["UK", "Germany", "France", "Netherlands", "Sweden"],
+      "target_websites": [
+        "https://www.petplan.co.uk/",
+        "https://www.animalfriends.co.uk/",
+        "https://www.directline.com/pet-insurance",
+        "https://www.confused.com/pet-insurance",
+        "https://www.comparethemarket.com/pet-insurance/",
+        "https://www.agria.co.uk/",
+        "https://www.allianz.de/tierversicherung/",
+        "https://www.uelzener.de/",
+        "https://www.santevet.fr/",
+        "https://www.bulle-bleue.fr/",
+        "https://www.agria.se/",
+        "https://www.if.se/privat/djurforsakring"
+      ],
+      "major_insurers": ["PetPlan", "Animal Friends", "Direct Line", "Agria", "Allianz", "Uelzener", "SantéVet"]
+    },
+    "NA": {
+      "region_name": "North America",
+      "countries": ["United States", "Mexico"],
+      "target_websites": [
+        "https://www.petinsurance.com/",
+        "https://www.aspcapetinsurance.com/",
+        "https://www.healthypawspetinsurance.com/",
+        "https://www.akcpetinsurance.com/",
+        "https://www.hartvillepetinsurance.com/",
+        "https://www.trupanion.com/",
+        "https://www.embracepetinsurance.com/",
+        "https://www.petfirst.com/",
+        "https://www.figo.pet/",
+        "https://www.lemonade.com/pet/",
+        "https://www.metlife.com/insurance/pet-insurance/",
+        "https://www.progressive.com/pet/"
+      ],
+      "major_insurers": ["Nationwide", "ASPCA", "Healthy Paws", "AKC", "Hartville", "Trupanion", "Embrace", "Figo", "Lemonade"]
+    },
+    "SA": {
+      "region_name": "South America",
+      "countries": ["Brazil", "Argentina", "Chile", "Colombia"],
+      "target_websites": [
+        "https://www.portoseguro.com.br/seguro-pet",
+        "https://www.sulamerica.com.br/seguros/pet/",
+        "https://www.bradescoseguros.com.br/pet/",
+        "https://www.zurich.com.br/seguros/pet/",
+        "https://www.mapfre.com.br/seguros/pet/",
+        "https://www.liberty.com.br/seguros/pet/",
+        "https://www.sancorseguros.com.ar/seguros/mascotas/",
+        "https://www.laholando.com.ar/seguros/mascotas/",
+        "https://www.bice.cl/seguros/mascotas/",
+        "https://www.liberty.cl/seguros/mascotas/"
+      ],
+      "major_insurers": ["Porto Seguro", "SulAmérica", "Bradesco", "Zurich", "Mapfre", "Liberty", "Sancor", "La Holando", "BICE"]
+    }
+  }
+}

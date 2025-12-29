@@ -1,0 +1,506 @@
+{
+  "region": "SA",
+  "generated_at": "2025-09-14T11:13:05.766065",
+  "field_mappings": {
+    "q": {
+      "standard_name": "q",
+      "category": "General",
+      "data_type": "string",
+      "description": "",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "query": {
+      "standard_name": "query",
+      "category": "General",
+      "data_type": "string",
+      "description": "O que você procura?",
+      "usage_frequency": 60,
+      "insurers_count": 2,
+      "popularity_score": 0.5
+    },
+    "form-leads-pf": {
+      "standard_name": "form-leads-pf",
+      "category": "General",
+      "data_type": "enum",
+      "description": "form-leads-pf",
+      "usage_frequency": 21,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "nome": {
+      "standard_name": "nome",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Qual é seu nome completo? ",
+      "usage_frequency": 45,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "cpf": {
+      "standard_name": "cpf",
+      "category": "General",
+      "data_type": "string",
+      "description": "CPF ",
+      "usage_frequency": 21,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "celular": {
+      "standard_name": "celular",
+      "category": "Contact Information",
+      "data_type": "phone",
+      "description": "Telefone/Celular",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "email": {
+      "standard_name": "email",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Email",
+      "usage_frequency": 27,
+      "insurers_count": 2,
+      "popularity_score": 0.5
+    },
+    "checktelefone": {
+      "standard_name": "checktelefone",
+      "category": "Contact Information",
+      "data_type": "boolean",
+      "description": "checkTelefone",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "checkemail": {
+      "standard_name": "checkemail",
+      "category": "Contact Information",
+      "data_type": "boolean",
+      "description": "checkEmail",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "contatoerro": {
+      "standard_name": "contatoerro",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Telefone/Celular",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "cep": {
+      "standard_name": "cep",
+      "category": "General",
+      "data_type": "string",
+      "description": "Digite seu CEP",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "btn-enviar": {
+      "standard_name": "btn-enviar",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "uf": {
+      "standard_name": "uf",
+      "category": "General",
+      "data_type": "enum",
+      "description": "UF ",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "cidade": {
+      "standard_name": "cidade",
+      "category": "Contact Information",
+      "data_type": "enum",
+      "description": "Cidade ",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "endereco": {
+      "standard_name": "endereco",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Endereço ",
+      "usage_frequency": 24,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "form-leads-pj": {
+      "standard_name": "form-leads-pj",
+      "category": "General",
+      "data_type": "enum",
+      "description": "form-leads-pj",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "nomeempresa": {
+      "standard_name": "nomeempresa",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Qual é o nome de sua empresa? ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "cnpj": {
+      "standard_name": "cnpj",
+      "category": "General",
+      "data_type": "string",
+      "description": "CNPJ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "nomecontato": {
+      "standard_name": "nomecontato",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Nome do contato responsável pela empresa",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "numerofuncionarios": {
+      "standard_name": "numerofuncionarios",
+      "category": "General",
+      "data_type": "string",
+      "description": "Número de funcionários",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "slc-categoria": {
+      "standard_name": "slc-categoria",
+      "category": "Pet Information",
+      "data_type": "enum",
+      "description": "Categoria",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "slc-marca": {
+      "standard_name": "slc-marca",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Marca do veículo",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "ipt-endereco-autofill": {
+      "standard_name": "ipt-endereco-autofill",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Onde você se encontra",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "btn-preencher-endereco": {
+      "standard_name": "btn-preencher-endereco",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Onde você se encontra",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "ipt-endereco": {
+      "standard_name": "ipt-endereco",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Endereço",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "btn-raio": {
+      "standard_name": "btn-raio",
+      "category": "General",
+      "data_type": "string",
+      "description": "btn-raio",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "btn-buscaoficinas-buscar": {
+      "standard_name": "btn-buscaoficinas-buscar",
+      "category": "General",
+      "data_type": "string",
+      "description": "Unknown Field",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "csrftoken": {
+      "standard_name": "csrftoken",
+      "category": "General",
+      "data_type": "string",
+      "description": "CPF / CNPJ ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj": {
+      "standard_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj",
+      "category": "General",
+      "data_type": "string",
+      "description": "CPF / CNPJ ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice": {
+      "standard_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice",
+      "category": "General",
+      "data_type": "string",
+      "description": "Apólice ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices": {
+      "standard_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices",
+      "category": "General",
+      "data_type": "string",
+      "description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m": {
+      "standard_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Email ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail": {
+      "standard_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "g-recaptcha-response": {
+      "standard_name": "g-recaptcha-response",
+      "category": "General",
+      "data_type": "string",
+      "description": "g-recaptcha-response",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r": {
+      "standard_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r",
+      "category": "General",
+      "data_type": "string",
+      "description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t": {
+      "standard_name": "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t",
+      "category": "General",
+      "data_type": "string",
+      "description": "viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f": {
+      "standard_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f",
+      "category": "General",
+      "data_type": "string",
+      "description": "CPF ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h": {
+      "standard_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h",
+      "category": "General",
+      "data_type": "string",
+      "description": "Data de nascimento ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo": {
+      "standard_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo",
+      "category": "General",
+      "data_type": "enum",
+      "description": "Sexo ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit": {
+      "standard_name": "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit",
+      "category": "General",
+      "data_type": "string",
+      "description": "CPF ",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "hiredate": {
+      "standard_name": "hiredate",
+      "category": "General",
+      "data_type": "date",
+      "description": "Fecha de Contratación",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "numberreference": {
+      "standard_name": "numberreference",
+      "category": "General",
+      "data_type": "string",
+      "description": "Nro. de referencia",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "name": {
+      "standard_name": "name",
+      "category": "Personal Information",
+      "data_type": "string",
+      "description": "Nombre y Apellido",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "documentnumber": {
+      "standard_name": "documentnumber",
+      "category": "General",
+      "data_type": "string",
+      "description": "documentNumber",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "areacode": {
+      "standard_name": "areacode",
+      "category": "General",
+      "data_type": "string",
+      "description": "Cod Área",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "phonenumber": {
+      "standard_name": "phonenumber",
+      "category": "Contact Information",
+      "data_type": "string",
+      "description": "Número",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    },
+    "description": {
+      "standard_name": "description",
+      "category": "General",
+      "data_type": "text",
+      "description": "Motivo",
+      "usage_frequency": 3,
+      "insurers_count": 1,
+      "popularity_score": 0.25
+    }
+  },
+  "category_mappings": {
+    "General": [
+      "q",
+      "query",
+      "form-leads-pf",
+      "cpf",
+      "cep",
+      "btn-enviar",
+      "uf",
+      "form-leads-pj",
+      "cnpj",
+      "numerofuncionarios",
+      "slc-marca",
+      "btn-raio",
+      "btn-buscaoficinas-buscar",
+      "csrftoken",
+      "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj",
+      "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice",
+      "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices",
+      "g-recaptcha-response",
+      "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r",
+      "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t",
+      "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f",
+      "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h",
+      "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo",
+      "viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit",
+      "hiredate",
+      "numberreference",
+      "documentnumber",
+      "areacode",
+      "description"
+    ],
+    "Personal Information": [
+      "nome",
+      "nomeempresa",
+      "nomecontato",
+      "name"
+    ],
+    "Contact Information": [
+      "celular",
+      "email",
+      "checktelefone",
+      "checkemail",
+      "contatoerro",
+      "cidade",
+      "endereco",
+      "ipt-endereco-autofill",
+      "btn-preencher-endereco",
+      "ipt-endereco",
+      "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m",
+      "viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail",
+      "phonenumber"
+    ],
+    "Pet Information": [
+      "slc-categoria"
+    ]
+  },
+  "cross_insurer_fields": [
+    {
+      "field_name": "query",
+      "insurers": [
+        "Mapfre",
+        "Bradesco"
+      ],
+      "usage_count": 60,
+      "category": "General"
+    },
+    {
+      "field_name": "email",
+      "insurers": [
+        "Bradesco",
+        "Sancorseguros"
+      ],
+      "usage_count": 27,
+      "category": "Contact Information"
+    }
+  ]
+}

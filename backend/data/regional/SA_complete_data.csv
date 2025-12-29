@@ -1,0 +1,490 @@
+Region,Insurer,Form Name,Form Type,Field Name,Description,Data Type,ACORD Hint,Codeset Reference,Grouped Category,Original Field Name,Source File,Last Updated
+SA,Porto Seguro,SA_Porto Seguro_form_1,General Form,q,,string,,,General,q,SA_Porto Seguro_form_1.json,2025-09-14T00:44:12.167696
+SA,Bradesco,SA_Bradesco_form_2,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_2.json,2025-09-14T00:47:50.113061
+SA,Bradesco,SA_Bradesco_form_3,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_3.json,2025-09-14T00:48:00.874801
+SA,Bradesco,SA_Bradesco_form_4,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_5,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_6,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_6.json,2025-09-14T00:48:10.641216
+SA,Bradesco,SA_Bradesco_form_7,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_8,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_9,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_9.json,2025-09-14T00:48:20.373114
+SA,Bradesco,SA_Bradesco_form_10,General Form,form-leads-pj,form-leads-pj,enum,,,General,form-leads-pj,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,nomeempresa,Qual é o nome de sua empresa? ,string,,,Personal Information,nomeEmpresa,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,cnpj,CNPJ,string,,,General,cnpj,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,nomecontato,Nome do contato responsável pela empresa,string,,,Personal Information,nomeContato,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,numerofuncionarios,Número de funcionários,string,,,General,numerofuncionarios,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_11,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_12,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_12.json,2025-09-14T00:48:30.756933
+SA,Bradesco,SA_Bradesco_form_13,General Form,slc-categoria,Categoria,enum,,Species_codes.cat,Pet Information,slc-categoria,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,slc-marca,Marca do veículo,enum,,,General,slc-marca,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,ipt-endereco-autofill,Onde você se encontra,string,,,Contact Information,ipt-endereco-autofill,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-preencher-endereco,Onde você se encontra,string,,,Contact Information,btn-preencher-endereco,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,ipt-endereco,Endereço,string,,,Contact Information,ipt-endereco,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-raio,btn-raio,string,,,General,btn-raio,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-buscaoficinas-buscar,Unknown Field,string,,,General,btn-buscaoficinas-buscar,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_14,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_14.json,2025-09-14T00:48:40.398648
+SA,Bradesco,SA_Bradesco_form_15,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_16,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_17,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_17.json,2025-09-14T00:48:49.865327
+SA,Bradesco,SA_Bradesco_form_18,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_19,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_20,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_20.json,2025-09-14T00:49:06.325741
+SA,Bradesco,SA_Bradesco_form_21,General Form,csrftoken,CPF / CNPJ ,string,,,General,csrftoken,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj,CPF / CNPJ ,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:cpfcnpj,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice,Apólice ,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:apolice,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m,Email ,string,,,Contact Information,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1m,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail,string,,,Contact Information,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,g-recaptcha-response,g-recaptcha-response,string,,,General,g-recaptcha-response,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_22,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_22.json,2025-09-14T00:49:23.225350
+SA,Bradesco,SA_Bradesco_form_23,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_24,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_25,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_25.json,2025-09-14T00:49:27.740434
+SA,Bradesco,SA_Bradesco_form_26,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_27,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_28,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_28.json,2025-09-14T00:49:40.597888
+SA,Bradesco,SA_Bradesco_form_29,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_29.json,2025-09-14T00:49:49.718552
+SA,Bradesco,SA_Bradesco_form_30,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_30.json,2025-09-14T00:50:07.340857
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f,CPF ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:j_id_f,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h,Data de nascimento ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:j_id_h,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo,Sexo ,enum,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:sexo,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit,CPF ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b_SUBMIT,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_32,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_32.json,2025-09-14T00:50:17.560804
+SA,Bradesco,SA_Bradesco_form_33,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_34,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Mapfre,SA_Mapfre_form_35,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_35.json,2025-09-14T00:53:35.470327
+SA,Mapfre,SA_Mapfre_form_36,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_36.json,2025-09-14T00:53:43.840258
+SA,Mapfre,SA_Mapfre_form_37,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_37.json,2025-09-14T00:53:51.414642
+SA,Mapfre,SA_Mapfre_form_38,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_38.json,2025-09-14T00:54:02.787876
+SA,Mapfre,SA_Mapfre_form_39,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_39.json,2025-09-14T00:54:09.038323
+SA,Mapfre,SA_Mapfre_form_40,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_40.json,2025-09-14T00:54:15.511134
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,hiredate,Fecha de Contratación,date,,,General,hireDate,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,numberreference,Nro. de referencia,string,,,General,numberReference,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,name,Nombre y Apellido,string,,,Personal Information,name,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,documentnumber,documentNumber,string,,,General,documentNumber,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,email,Email,email,,,Contact Information,email,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,areacode,Cod Área,string,,,General,areaCode,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,phonenumber,Número,string,,,Contact Information,phoneNumber,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,description,Motivo,text,,,General,description,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Porto Seguro,SA_Porto Seguro_form_1,General Form,q,,string,,,General,q,SA_Porto Seguro_form_1.json,2025-09-14T00:44:12.167696
+SA,Bradesco,SA_Bradesco_form_2,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_2.json,2025-09-14T00:47:50.113061
+SA,Bradesco,SA_Bradesco_form_3,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_3.json,2025-09-14T00:48:00.874801
+SA,Bradesco,SA_Bradesco_form_4,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_5,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_6,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_6.json,2025-09-14T00:48:10.641216
+SA,Bradesco,SA_Bradesco_form_7,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_8,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_9,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_9.json,2025-09-14T00:48:20.373114
+SA,Bradesco,SA_Bradesco_form_10,General Form,form-leads-pj,form-leads-pj,enum,,,General,form-leads-pj,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,nomeempresa,Qual é o nome de sua empresa? ,string,,,Personal Information,nomeEmpresa,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,cnpj,CNPJ,string,,,General,cnpj,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,nomecontato,Nome do contato responsável pela empresa,string,,,Personal Information,nomeContato,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,numerofuncionarios,Número de funcionários,string,,,General,numerofuncionarios,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_11,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_12,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_12.json,2025-09-14T00:48:30.756933
+SA,Bradesco,SA_Bradesco_form_13,General Form,slc-categoria,Categoria,enum,,Species_codes.cat,Pet Information,slc-categoria,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,slc-marca,Marca do veículo,enum,,,General,slc-marca,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,ipt-endereco-autofill,Onde você se encontra,string,,,Contact Information,ipt-endereco-autofill,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-preencher-endereco,Onde você se encontra,string,,,Contact Information,btn-preencher-endereco,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,ipt-endereco,Endereço,string,,,Contact Information,ipt-endereco,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-raio,btn-raio,string,,,General,btn-raio,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-buscaoficinas-buscar,Unknown Field,string,,,General,btn-buscaoficinas-buscar,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_14,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_14.json,2025-09-14T00:48:40.398648
+SA,Bradesco,SA_Bradesco_form_15,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_16,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_17,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_17.json,2025-09-14T00:48:49.865327
+SA,Bradesco,SA_Bradesco_form_18,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_19,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_20,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_20.json,2025-09-14T00:49:06.325741
+SA,Bradesco,SA_Bradesco_form_21,General Form,csrftoken,CPF / CNPJ ,string,,,General,csrftoken,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj,CPF / CNPJ ,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:cpfcnpj,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice,Apólice ,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:apolice,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m,Email ,string,,,Contact Information,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1m,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail,string,,,Contact Information,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,g-recaptcha-response,g-recaptcha-response,string,,,General,g-recaptcha-response,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_22,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_22.json,2025-09-14T00:49:23.225350
+SA,Bradesco,SA_Bradesco_form_23,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_24,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_25,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_25.json,2025-09-14T00:49:27.740434
+SA,Bradesco,SA_Bradesco_form_26,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_27,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_28,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_28.json,2025-09-14T00:49:40.597888
+SA,Bradesco,SA_Bradesco_form_29,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_29.json,2025-09-14T00:49:49.718552
+SA,Bradesco,SA_Bradesco_form_30,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_30.json,2025-09-14T00:50:07.340857
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f,CPF ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:j_id_f,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h,Data de nascimento ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:j_id_h,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo,Sexo ,enum,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:sexo,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit,CPF ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b_SUBMIT,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_32,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_32.json,2025-09-14T00:50:17.560804
+SA,Bradesco,SA_Bradesco_form_33,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_34,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Mapfre,SA_Mapfre_form_35,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_35.json,2025-09-14T00:53:35.470327
+SA,Mapfre,SA_Mapfre_form_36,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_36.json,2025-09-14T00:53:43.840258
+SA,Mapfre,SA_Mapfre_form_37,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_37.json,2025-09-14T00:53:51.414642
+SA,Mapfre,SA_Mapfre_form_38,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_38.json,2025-09-14T00:54:02.787876
+SA,Mapfre,SA_Mapfre_form_39,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_39.json,2025-09-14T00:54:09.038323
+SA,Mapfre,SA_Mapfre_form_40,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_40.json,2025-09-14T00:54:15.511134
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,hiredate,Fecha de Contratación,date,,,General,hireDate,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,numberreference,Nro. de referencia,string,,,General,numberReference,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,name,Nombre y Apellido,string,,,Personal Information,name,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,documentnumber,documentNumber,string,,,General,documentNumber,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,email,Email,email,,,Contact Information,email,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,areacode,Cod Área,string,,,General,areaCode,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,phonenumber,Número,string,,,Contact Information,phoneNumber,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,description,Motivo,text,,,General,description,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Porto Seguro,SA_Porto Seguro_form_1,General Form,q,,string,,,General,q,SA_Porto Seguro_form_1.json,2025-09-14T00:44:12.167696
+SA,Bradesco,SA_Bradesco_form_2,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_2.json,2025-09-14T00:47:50.113061
+SA,Bradesco,SA_Bradesco_form_3,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_3.json,2025-09-14T00:48:00.874801
+SA,Bradesco,SA_Bradesco_form_4,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_4,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_4.json,2025-09-14T00:48:00.884544
+SA,Bradesco,SA_Bradesco_form_5,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_5,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_5.json,2025-09-14T00:48:00.890185
+SA,Bradesco,SA_Bradesco_form_6,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_6.json,2025-09-14T00:48:10.641216
+SA,Bradesco,SA_Bradesco_form_7,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_7,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_7.json,2025-09-14T00:48:10.655336
+SA,Bradesco,SA_Bradesco_form_8,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_8,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_8.json,2025-09-14T00:48:10.663400
+SA,Bradesco,SA_Bradesco_form_9,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_9.json,2025-09-14T00:48:20.373114
+SA,Bradesco,SA_Bradesco_form_10,General Form,form-leads-pj,form-leads-pj,enum,,,General,form-leads-pj,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,nomeempresa,Qual é o nome de sua empresa? ,string,,,Personal Information,nomeEmpresa,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,cnpj,CNPJ,string,,,General,cnpj,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,nomecontato,Nome do contato responsável pela empresa,string,,,Personal Information,nomeContato,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,numerofuncionarios,Número de funcionários,string,,,General,numerofuncionarios,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_10,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_10.json,2025-09-14T00:48:20.382660
+SA,Bradesco,SA_Bradesco_form_11,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_11,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_11.json,2025-09-14T00:48:20.389262
+SA,Bradesco,SA_Bradesco_form_12,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_12.json,2025-09-14T00:48:30.756933
+SA,Bradesco,SA_Bradesco_form_13,General Form,slc-categoria,Categoria,enum,,Species_codes.cat,Pet Information,slc-categoria,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,slc-marca,Marca do veículo,enum,,,General,slc-marca,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,ipt-endereco-autofill,Onde você se encontra,string,,,Contact Information,ipt-endereco-autofill,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-preencher-endereco,Onde você se encontra,string,,,Contact Information,btn-preencher-endereco,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,ipt-endereco,Endereço,string,,,Contact Information,ipt-endereco,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-raio,btn-raio,string,,,General,btn-raio,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_13,General Form,btn-buscaoficinas-buscar,Unknown Field,string,,,General,btn-buscaoficinas-buscar,SA_Bradesco_form_13.json,2025-09-14T00:48:30.776586
+SA,Bradesco,SA_Bradesco_form_14,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_14.json,2025-09-14T00:48:40.398648
+SA,Bradesco,SA_Bradesco_form_15,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_15,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_15.json,2025-09-14T00:48:40.406135
+SA,Bradesco,SA_Bradesco_form_16,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_16,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_16.json,2025-09-14T00:48:40.415944
+SA,Bradesco,SA_Bradesco_form_17,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_17.json,2025-09-14T00:48:49.865327
+SA,Bradesco,SA_Bradesco_form_18,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_18,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_18.json,2025-09-14T00:48:49.874161
+SA,Bradesco,SA_Bradesco_form_19,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_19,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_19.json,2025-09-14T00:48:49.879230
+SA,Bradesco,SA_Bradesco_form_20,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_20.json,2025-09-14T00:49:06.325741
+SA,Bradesco,SA_Bradesco_form_21,General Form,csrftoken,CPF / CNPJ ,string,,,General,csrftoken,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:cpfcnpj,CPF / CNPJ ,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:cpfcnpj,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:apolice,Apólice ,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:apolice,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:pesquisarpolices,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:pesquisarPolices,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1m,Email ,string,,,Contact Information,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1m,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:doenviaremail,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail,string,,,Contact Information,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:doEnviarEmail,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,g-recaptcha-response,g-recaptcha-response,string,,,General,g-recaptcha-response,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1r,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1r,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_21,General Form,viewns_z7_mpd81g80po4d30qpq3l29p0sk0_:formsegundaviaboleto:j_id_1t,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t,string,,,General,viewns_Z7_MPD81G80PO4D30QPQ3L29P0SK0_:formSegundaViaBoleto:j_id_1t,SA_Bradesco_form_21.json,2025-09-14T00:49:06.332794
+SA,Bradesco,SA_Bradesco_form_22,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_22.json,2025-09-14T00:49:23.225350
+SA,Bradesco,SA_Bradesco_form_23,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_23,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_23.json,2025-09-14T00:49:23.231293
+SA,Bradesco,SA_Bradesco_form_24,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_24,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_24.json,2025-09-14T00:49:23.235311
+SA,Bradesco,SA_Bradesco_form_25,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_25.json,2025-09-14T00:49:27.740434
+SA,Bradesco,SA_Bradesco_form_26,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_26,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_26.json,2025-09-14T00:49:27.747473
+SA,Bradesco,SA_Bradesco_form_27,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_27,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_27.json,2025-09-14T00:49:27.752307
+SA,Bradesco,SA_Bradesco_form_28,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_28.json,2025-09-14T00:49:40.597888
+SA,Bradesco,SA_Bradesco_form_29,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_29.json,2025-09-14T00:49:49.718552
+SA,Bradesco,SA_Bradesco_form_30,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_30.json,2025-09-14T00:50:07.340857
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_f,CPF ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:j_id_f,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:j_id_h,Data de nascimento ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:j_id_h,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b:sexo,Sexo ,enum,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b:sexo,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_31,General Form,viewns_z7_mpd81g80p846a066oqhcoc35e1_:j_id_b_submit,CPF ,string,,,General,viewns_Z7_MPD81G80P846A066OQHCOC35E1_:j_id_b_SUBMIT,SA_Bradesco_form_31.json,2025-09-14T00:50:07.347549
+SA,Bradesco,SA_Bradesco_form_32,General Form,query,O que você procura?,string,,,General,query,SA_Bradesco_form_32.json,2025-09-14T00:50:17.560804
+SA,Bradesco,SA_Bradesco_form_33,General Form,form-leads-pf,form-leads-pf,enum,,,General,form-leads-pf,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,nome,Qual é seu nome completo? ,string,,,Personal Information,nome,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,cpf,CPF ,string,,,General,cpf,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,celular,Telefone/Celular,phone,,,Contact Information,celular,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,email,Email,string,,,Contact Information,email,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,checktelefone,checkTelefone,boolean,,,Contact Information,checkTelefone,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,checkemail,checkEmail,boolean,,,Contact Information,checkEmail,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,contatoerro,Telefone/Celular,string,,,Contact Information,contatoErro,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,cep,Digite seu CEP,string,,,General,cep,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_33,General Form,btn-enviar,Unknown Field,string,,,General,btn-enviar,SA_Bradesco_form_33.json,2025-09-14T00:50:17.568163
+SA,Bradesco,SA_Bradesco_form_34,General Form,uf,UF ,enum,,,General,uf,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,cidade,Cidade ,enum,,,Contact Information,cidade,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,nome,Bairro,string,,,Personal Information,nome,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Bradesco,SA_Bradesco_form_34,General Form,endereco,Endereço ,string,,,Contact Information,endereco,SA_Bradesco_form_34.json,2025-09-14T00:50:17.573055
+SA,Mapfre,SA_Mapfre_form_35,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_35.json,2025-09-14T00:53:35.470327
+SA,Mapfre,SA_Mapfre_form_36,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_36.json,2025-09-14T00:53:43.840258
+SA,Mapfre,SA_Mapfre_form_37,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_37.json,2025-09-14T00:53:51.414642
+SA,Mapfre,SA_Mapfre_form_38,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_38.json,2025-09-14T00:54:02.787876
+SA,Mapfre,SA_Mapfre_form_39,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_39.json,2025-09-14T00:54:09.038323
+SA,Mapfre,SA_Mapfre_form_40,General Form,query,O que você precisa?,string,,,General,query,SA_Mapfre_form_40.json,2025-09-14T00:54:15.511134
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,hiredate,Fecha de Contratación,date,,,General,hireDate,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,numberreference,Nro. de referencia,string,,,General,numberReference,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,name,Nombre y Apellido,string,,,Personal Information,name,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,documentnumber,documentNumber,string,,,General,documentNumber,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,email,Email,email,,,Contact Information,email,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,areacode,Cod Área,string,,,General,areaCode,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,phonenumber,Número,string,,,Contact Information,phoneNumber,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
+SA,Sancorseguros,SA_Sancorseguros_form_41,General Form,description,Motivo,text,,,General,description,SA_Sancorseguros_form_41.json,2025-09-14T00:55:01.779724
